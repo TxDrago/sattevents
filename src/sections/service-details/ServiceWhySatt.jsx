@@ -43,7 +43,7 @@ const ServiceWhySatt = ({ service }) => {
               >
                 <div className="flex items-start gap-5">
                   <span className="mt-1 text-[12px] tracking-[0.2em] text-[var(--satt-gold)]">
-                    {String(index + 1).padStart(2, "0")}
+                    {/* {String(index + 1).padStart(2, "0")} */}
                   </span>
 
                   <p className="font-heading text-xl leading-snug sm:text-2xl">

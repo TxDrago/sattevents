@@ -115,7 +115,7 @@ const PartnerDetailShowcase = ({ partner }) => {
                   "
                 >
                   <span className="text-[10px] tracking-[0.15em] text-[var(--satt-gold)]">
-                    {String(index + 1).padStart(2, "0")}
+                    {/* {String(index + 1).padStart(2, "0")} */}
                   </span>
 
                   <h3 className="mt-8 font-heading text-xl font-bold text-[var(--satt-text-primary)]">
@@ -209,7 +209,7 @@ const PartnerDetailShowcase = ({ partner }) => {
                     className="bg-[var(--satt-text-primary)] p-8"
                   >
                     <span className="text-[10px] tracking-[0.2em] text-[var(--satt-gold-bright)]">
-                      {String(index + 1).padStart(2, "0")}
+                      {/* {String(index + 1).padStart(2, "0")} */}
                     </span>
 
                     <h3 className="mt-4 font-heading text-2xl font-bold">

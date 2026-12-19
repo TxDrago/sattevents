@@ -257,7 +257,7 @@ const ServiceGallery = ({ service }) => {
                     backdrop-blur-sm
                   "
                 >
-                  {String(index + 1).padStart(2, "0")}
+                  {/* {String(index + 1).padStart(2, "0")} */}
                 </span>
               </div>
             </div>

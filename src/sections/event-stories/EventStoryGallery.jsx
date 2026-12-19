@@ -77,7 +77,7 @@ const EventStoryGallery = ({ event }) => {
 
                 <div className="absolute bottom-5 left-5">
                   <span className="text-[9px] tracking-[0.2em] text-white opacity-0 transition-opacity duration-300 group-hover:opacity-100">
-                    {String(index + 1).padStart(2, "0")}
+                    {/* {String(index + 1).padStart(2, "0")} */}
                   </span>
                 </div>
               </motion.div>
