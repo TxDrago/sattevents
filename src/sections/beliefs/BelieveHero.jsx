@@ -7,7 +7,7 @@ const BeliefsHero = () => {
    <section className="relative h-[100vh] min-h-[550px] bg-[#171717]">
   <div className="absolute inset-0 flex items-center justify-center">
     <img
-      src="/images/Beliefs/Beliefs-Hero.png"
+      src="/images/beliefs/Beliefs-Hero.png"
       alt="Satt Event Planners"
       className="h-full w-full object-fill"
     />
