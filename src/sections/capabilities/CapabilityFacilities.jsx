@@ -35,7 +35,7 @@ const CapabilityFacilities = ({ capability }) => {
               {facilities.title}
             </h2>
 
-            <p className="mt-6 max-w-xl text-sm leading-7 text-[var(--satt-text-secondary)]">
+            <p className="mt-6 max-w-xl text-l bold leading-7 text-[var(--satt-text-secondary)]">
               {facilities.description}
             </p>
 

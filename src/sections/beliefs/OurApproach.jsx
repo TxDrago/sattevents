@@ -57,7 +57,7 @@ const OurApproach = () => {
             </span>
           </h2>
 
-          <p className="mx-auto mt-6 max-w-2xl text-sm leading-7 text-[var(--satt-text-secondary)] md:text-base">
+          <p className="mx-auto mt-6 max-w-2xl text-l bold leading-7 text-[var(--satt-text-secondary)] md:text-base">
             A thoughtful approach that keeps creativity at the heart
             of every experience.
           </p>
@@ -106,7 +106,7 @@ const OurApproach = () => {
                 {item.title}
               </h3>
 
-              <p className="mt-4 text-sm leading-7 text-[var(--satt-text-secondary)]">
+              <p className="mt-4 text-l bold leading-7 text-[var(--satt-text-secondary)]">
                 {item.text}
               </p>
 

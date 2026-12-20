@@ -135,7 +135,7 @@ const WhySatt = () => {
                     {reason.title}
                   </h3>
 
-                  <p className="font-body mt-5 text-sm leading-7 text-[var(--satt-text-secondary)]">
+                  <p className="font-body mt-5 text-l bold leading-7 text-[var(--satt-text-secondary)]">
                     {reason.description}
                   </p>
                 </div>

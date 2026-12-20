@@ -91,7 +91,7 @@ const ExperienceJourney = () => {
                   {item.title}
                 </h3>
 
-                <p className="mt-5 text-sm leading-7 text-[var(--satt-text-secondary)]">
+                <p className="mt-5 text-l bold leading-7 text-[var(--satt-text-secondary)]">
                   {item.text}
                 </p>
 

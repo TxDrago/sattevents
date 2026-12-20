@@ -39,7 +39,7 @@ const CapabilityProcess = ({ capability }) => {
                 {step.title}
               </h3>
 
-              <p className="mt-4 text-sm leading-7 text-[var(--satt-text-secondary)]">
+              <p className="mt-4 text-l bold leading-7 text-[var(--satt-text-secondary)]">
                 {step.text}
               </p>
             </motion.div>

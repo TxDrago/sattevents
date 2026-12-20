@@ -52,7 +52,7 @@ const EventStoryCTA = ({ event }) => {
           )}
 
           {cta.text && (
-            <p className="mx-auto mt-7 max-w-2xl text-sm leading-7 text-white/65 md:text-base">
+            <p className="mx-auto mt-7 max-w-2xl text-l bold leading-7 text-white/65 md:text-base">
               {cta.text}
             </p>
           )}

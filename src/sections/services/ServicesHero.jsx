@@ -42,7 +42,7 @@ const ServicesHero = () => {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.7, delay: 0.25 }}
-              className="mt-8 max-w-xl text-sm leading-7 text-[var(--satt-text-secondary)] md:text-base"
+              className="mt-8 max-w-xl text-l bold leading-7 text-[var(--satt-text-secondary)] md:text-base"
             >
               From the first idea to the final moment, SATT brings together
               strategy, creativity, design and flawless execution to create

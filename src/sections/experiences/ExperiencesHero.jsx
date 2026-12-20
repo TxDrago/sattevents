@@ -40,7 +40,7 @@ const ExperiencesHero = () => {
               </span>
             </h1>
 
-            <p className="mt-7 max-w-2xl text-sm leading-7 text-white/80 md:text-base">
+            <p className="mt-7 max-w-2xl text-l bold leading-7 text-white/80 md:text-base">
               We create experiences that bring people together, spark
               emotions and leave a lasting impression long after the event
               is over.

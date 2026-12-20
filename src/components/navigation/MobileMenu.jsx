@@ -469,7 +469,7 @@ const MobileMenu = ({ open, onClose }) => {
                   border border-[var(--satt-gold)]
                   bg-[var(--satt-gold)]
                   px-6 py-4
-                  text-center text-sm uppercase tracking-[0.18em]
+                  text-center text-l bold uppercase tracking-[0.18em]
                   transition-all duration-300
                   hover:bg-[var(--satt-gold-dark)]
                   hover:text-white

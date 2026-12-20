@@ -34,7 +34,7 @@ const EventStoryDeliverables = ({ event }) => {
 
           <div className="flex items-end">
             {deliverables.description && (
-              <p className="max-w-xl text-sm leading-7 text-[var(--satt-text-secondary)]">
+              <p className="max-w-xl text-l bold leading-7 text-[var(--satt-text-secondary)]">
                 {deliverables.description}
               </p>
             )}
@@ -84,7 +84,7 @@ const EventStoryDeliverables = ({ event }) => {
                 </h3>
 
                 {item.text && (
-                  <p className="mt-4 text-sm leading-6 text-[var(--satt-text-secondary)]">
+                  <p className="mt-4 text-l bold leading-6 text-[var(--satt-text-secondary)]">
                     {item.text}
                   </p>
                 )}

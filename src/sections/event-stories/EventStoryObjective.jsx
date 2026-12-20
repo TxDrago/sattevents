@@ -57,7 +57,7 @@ const EventStoryObjective = ({ event }) => {
             )}
 
             {objective.text && (
-              <p className="mt-6 text-sm leading-7 text-[var(--satt-text-secondary)]">
+              <p className="mt-6 text-l bold leading-7 text-[var(--satt-text-secondary)]">
                 {objective.text}
               </p>
             )}
@@ -72,7 +72,7 @@ const EventStoryObjective = ({ event }) => {
                     {/* {String(index + 1).padStart(2, "0")} */}
                   </span>
 
-                  <span className="text-sm">
+                  <span className="text-l bold">
                     {point}
                   </span>
                 </div>

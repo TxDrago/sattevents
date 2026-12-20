@@ -20,7 +20,7 @@ const HeroPanels = () => {
           What are we creating together?
         </h1>
 
-        <p className="mx-auto mt-3 max-w-xl text-xs leading-5 text-white/65 sm:text-sm">
+        <p className="mx-auto mt-3 max-w-xl text-xs leading-5 text-white/65 sm:text-l bold">
           Choose an experience and discover how Satt brings your vision to life.
         </p>
       </div>

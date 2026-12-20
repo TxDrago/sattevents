@@ -52,7 +52,7 @@ const Footer = () => {
             </span>
           </h2>
 
-          <p className="mt-6 max-w-2xl text-sm leading-7 text-white/60 md:text-base md:leading-8">
+          <p className="mt-6 max-w-2xl text-l bold leading-7 text-white/60 md:text-base md:leading-8">
             From intimate celebrations to grand productions, we bring
             together thoughtful design, immersive experiences and seamless
             execution to turn your vision into moments worth remembering.
@@ -86,7 +86,7 @@ const Footer = () => {
 
               <Link
                 href="/"
-                className="group flex w-fit items-center gap-2 text-sm text-white/60 transition-colors duration-300 hover:text-[var(--satt-gold-bright)]"
+                className="group flex w-fit items-center gap-2 text-l bold text-white/60 transition-colors duration-300 hover:text-[var(--satt-gold-bright)]"
               >
                 Home
 
@@ -99,7 +99,7 @@ const Footer = () => {
 
               <Link
                 href="/about"
-                className="group flex w-fit items-center gap-2 text-sm text-white/60 transition-colors duration-300 hover:text-[var(--satt-gold-bright)]"
+                className="group flex w-fit items-center gap-2 text-l bold text-white/60 transition-colors duration-300 hover:text-[var(--satt-gold-bright)]"
               >
                 About Satt
 
@@ -112,7 +112,7 @@ const Footer = () => {
 
               <Link
                 href="/experiences"
-                className="group flex w-fit items-center gap-2 text-sm text-white/60 transition-colors duration-300 hover:text-[var(--satt-gold-bright)]"
+                className="group flex w-fit items-center gap-2 text-l bold text-white/60 transition-colors duration-300 hover:text-[var(--satt-gold-bright)]"
               >
                 Experiences
 
@@ -125,7 +125,7 @@ const Footer = () => {
 
               <Link
                 href="/services"
-                className="group flex w-fit items-center gap-2 text-sm text-white/60 transition-colors duration-300 hover:text-[var(--satt-gold-bright)]"
+                className="group flex w-fit items-center gap-2 text-l bold text-white/60 transition-colors duration-300 hover:text-[var(--satt-gold-bright)]"
               >
                 Services
 
@@ -138,7 +138,7 @@ const Footer = () => {
 
               <Link
                 href="/gallery"
-                className="group flex w-fit items-center gap-2 text-sm text-white/60 transition-colors duration-300 hover:text-[var(--satt-gold-bright)]"
+                className="group flex w-fit items-center gap-2 text-l bold text-white/60 transition-colors duration-300 hover:text-[var(--satt-gold-bright)]"
               >
                 Gallery
 
@@ -151,7 +151,7 @@ const Footer = () => {
 
               <Link
                 href="/contact"
-                className="group flex w-fit items-center gap-2 text-sm text-white/60 transition-colors duration-300 hover:text-[var(--satt-gold-bright)]"
+                className="group flex w-fit items-center gap-2 text-l bold text-white/60 transition-colors duration-300 hover:text-[var(--satt-gold-bright)]"
               >
                 Contact
 
@@ -188,7 +188,7 @@ const Footer = () => {
                 <Link
                   key={service.href}
                   href={service.href}
-                  className="group flex w-fit items-center gap-2 text-sm text-white/60 transition-colors duration-300 hover:text-[var(--satt-gold-bright)]"
+                  className="group flex w-fit items-center gap-2 text-l bold text-white/60 transition-colors duration-300 hover:text-[var(--satt-gold-bright)]"
                 >
                   {service.title}
 
@@ -255,7 +255,7 @@ const Footer = () => {
                       Address
                     </p>
 
-                    <p className="mt-2 text-sm leading-6 uppercase text-white/80">
+                    <p className="mt-2 text-l bold leading-6 uppercase text-white/80">
                       106, BANK COLONY,
                       <br />
                       ANNAPURNA ROAD,
@@ -285,7 +285,7 @@ const Footer = () => {
                       Mobile
                     </p>
 
-                    <p className="mt-2 text-sm text-white/80 transition-colors duration-300 group-hover:text-[var(--satt-gold-bright)]">
+                    <p className="mt-2 text-l bold text-white/80 transition-colors duration-300 group-hover:text-[var(--satt-gold-bright)]">
                       +91 74150-77724
                     </p>
                   </div>
@@ -308,7 +308,7 @@ const Footer = () => {
                       Email
                     </p>
 
-                    <p className="mt-2 break-all text-sm text-white/80 transition-colors duration-300 group-hover:text-[var(--satt-gold-bright)]">
+                    <p className="mt-2 break-all text-l bold text-white/80 transition-colors duration-300 group-hover:text-[var(--satt-gold-bright)]">
                       visit.sattevents@gmail.com
                     </p>
                   </div>

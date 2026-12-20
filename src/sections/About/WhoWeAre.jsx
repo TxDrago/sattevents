@@ -75,13 +75,13 @@ const WhoWeAre = () => {
             transition={{ duration: 0.8 }}
             className="max-w-xl"
           >
-            <p className="text-sm leading-7 text-[var(--satt-text-secondary)] md:text-base md:leading-8">
+            <p className="text-l bold leading-7 text-[var(--satt-text-secondary)] md:text-base md:leading-8">
               Satt Event Planners brings together creativity, planning and
               execution to create experiences that feel personal, effortless
               and unforgettable.
             </p>
 
-            <p className="mt-5 text-sm leading-7 text-[var(--satt-text-secondary)] md:text-base md:leading-8">
+            <p className="mt-5 text-l bold leading-7 text-[var(--satt-text-secondary)] md:text-base md:leading-8">
               From intimate celebrations to large-scale experiences, we
               believe every event deserves its own identity — shaped around
               the people, the purpose and the moments that matter.

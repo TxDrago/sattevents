@@ -154,7 +154,7 @@ const RecentWorks = () => {
                   {activeWork.location}
                 </p>
 
-                <p className="mt-8 text-sm leading-7 text-[var(--satt-text-secondary)]">
+                <p className="mt-8 text-l bold leading-7 text-[var(--satt-text-secondary)]">
                   {activeWork.description}
                 </p>
               </motion.div>

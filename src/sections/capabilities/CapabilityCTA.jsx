@@ -27,7 +27,7 @@ const CapabilityCTA = ({ capability }) => {
             {cta.title}
           </h2>
 
-          <p className="mx-auto mt-6 max-w-2xl text-sm leading-7 text-white/60">
+          <p className="mx-auto mt-6 max-w-2xl text-l bold leading-7 text-white/60">
             {cta.text}
           </p>
 

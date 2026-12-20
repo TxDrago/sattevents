@@ -42,7 +42,7 @@ const ExperiencesCTA = () => {
             </span>
           </h2>
 
-          <p className="mt-7 max-w-xl text-sm leading-7 text-white/75 md:text-base">
+          <p className="mt-7 max-w-xl text-l bold leading-7 text-white/75 md:text-base">
             Tell us about your vision, your audience and the experience you
             want to create. We'll help turn the idea into something people
             remember.

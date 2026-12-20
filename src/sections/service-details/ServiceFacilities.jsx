@@ -54,7 +54,7 @@ const ServiceFacilities = ({ service }) => {
                 {facilities.title}
               </h2>
 
-              <p className="mt-6 max-w-xl text-sm leading-7 text-white/55">
+              <p className="mt-6 max-w-xl text-l bold leading-7 text-white/55">
                 {facilities.description}
               </p>
             </motion.div>

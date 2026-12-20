@@ -32,7 +32,7 @@ const GalleryHero = () => {
             Experiences.
           </h1>
 
-          <p className="mt-7 max-w-xl text-sm leading-7 text-white/75 md:text-base">
+          <p className="mt-7 max-w-xl text-l bold leading-7 text-white/75 md:text-base">
             A collection of moments, celebrations and experiences created,
             produced and brought to life by SATT.
           </p>

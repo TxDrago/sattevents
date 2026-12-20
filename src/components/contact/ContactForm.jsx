@@ -101,7 +101,7 @@ export default function ContactForm() {
             Your story starts here.
           </h2>
 
-          <p className="mt-5 text-sm leading-7 text-[var(--satt-text-secondary)]">
+          <p className="mt-5 text-l bold leading-7 text-[var(--satt-text-secondary)]">
             We've received your enquiry. Our team will review the details
             and get back to you shortly.
           </p>
@@ -235,7 +235,7 @@ export default function ContactForm() {
           onChange={handleChange}
           rows={5}
           placeholder="Tell us about your vision, venue, requirements or anything else you'd like us to know..."
-          className="mt-3 w-full resize-none border-b border-black/20 bg-transparent px-0 py-3 text-sm outline-none transition-colors placeholder:text-black/30 focus:border-[var(--satt-gold-dark)]"
+          className="mt-3 w-full resize-none border-b border-black/20 bg-transparent px-0 py-3 text-l bold outline-none transition-colors placeholder:text-black/30 focus:border-[var(--satt-gold-dark)]"
         />
       </div>
 
@@ -244,7 +244,7 @@ export default function ContactForm() {
       {errorMessage && (
         <div
           role="alert"
-          className="border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-700"
+          className="border border-red-200 bg-red-50 px-4 py-3 text-l bold text-red-700"
         >
           {errorMessage}
         </div>
@@ -301,7 +301,7 @@ function Field({
         onChange={onChange}
         required={required}
         placeholder={placeholder}
-        className="mt-3 w-full border-b border-black/20 bg-transparent px-0 py-3 text-sm outline-none transition-colors placeholder:text-black/30 focus:border-[var(--satt-gold-dark)]"
+        className="mt-3 w-full border-b border-black/20 bg-transparent px-0 py-3 text-l bold outline-none transition-colors placeholder:text-black/30 focus:border-[var(--satt-gold-dark)]"
       />
     </div>
   );
@@ -334,7 +334,7 @@ function SelectField({
         value={value}
         onChange={onChange}
         required={required}
-        className="mt-3 w-full border-b border-black/20 bg-transparent px-0 py-3 text-sm outline-none transition-colors focus:border-[var(--satt-gold-dark)]"
+        className="mt-3 w-full border-b border-black/20 bg-transparent px-0 py-3 text-l bold outline-none transition-colors focus:border-[var(--satt-gold-dark)]"
       >
         <option value="">Select an option</option>
 

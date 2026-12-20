@@ -38,7 +38,7 @@ const EventStoryOverview = ({ event }) => {
             )}
 
             {overview.text && (
-              <p className="mt-7 max-w-xl text-sm leading-7 text-[var(--satt-text-secondary)] md:text-base">
+              <p className="mt-7 max-w-xl text-l bold leading-7 text-[var(--satt-text-secondary)] md:text-base">
                 {overview.text}
               </p>
             )}

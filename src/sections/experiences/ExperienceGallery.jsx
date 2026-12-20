@@ -54,7 +54,7 @@ const ExperienceGallery = () => {
 
           </div>
 
-          <p className="max-w-md text-sm leading-7 text-[var(--satt-text-secondary)]">
+          <p className="max-w-md text-l bold leading-7 text-[var(--satt-text-secondary)]">
             Every event has its own atmosphere, personality and story. These
             moments capture just a glimpse of what we create.
           </p>

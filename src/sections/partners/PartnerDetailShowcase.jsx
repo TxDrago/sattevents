@@ -61,11 +61,11 @@ const PartnerDetailShowcase = ({ partner }) => {
           </div>
 
           <div>
-            <p className="text-sm leading-8 text-[var(--satt-text-secondary)] md:text-base">
+            <p className="text-l bold leading-8 text-[var(--satt-text-secondary)] md:text-base">
               {partner.about}
             </p>
 
-            <p className="mt-6 text-sm leading-8 text-[var(--satt-text-secondary)] md:text-base">
+            <p className="mt-6 text-l bold leading-8 text-[var(--satt-text-secondary)] md:text-base">
               We collaborate with specialists who bring their own expertise,
               creativity and perspective to an event. Together, these
               individual strengths become part of a larger experience curated
@@ -144,7 +144,7 @@ const PartnerDetailShowcase = ({ partner }) => {
                 How They Plan Their Work
               </h2>
 
-              <p className="mt-5 text-sm leading-7 text-[var(--satt-text-secondary)]">
+              <p className="mt-5 text-l bold leading-7 text-[var(--satt-text-secondary)]">
                 Every partner brings their own process to the table. Their
                 approach is shaped around their expertise, the event and the
                 experience they want to create.
@@ -245,7 +245,7 @@ const PartnerDetailShowcase = ({ partner }) => {
                 </h2>
               </div>
 
-              <p className="max-w-md text-sm leading-7 text-[var(--satt-text-secondary)]">
+              <p className="max-w-md text-l bold leading-7 text-[var(--satt-text-secondary)]">
                 Explore selected moments, visual stories and experiences
                 created through the work of this partner and the Satt creative
                 network.
@@ -510,7 +510,7 @@ const PartnerDetailShowcase = ({ partner }) => {
             Why We Work Together
           </h2>
 
-          <p className="mx-auto mt-6 max-w-2xl text-sm leading-8 text-[var(--satt-text-secondary)]">
+          <p className="mx-auto mt-6 max-w-2xl text-l bold leading-8 text-[var(--satt-text-secondary)]">
             Great events are never created by one person. They come together
             through trusted people, shared standards and a common commitment
             to creating experiences that feel effortless for the client and

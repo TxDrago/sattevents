@@ -99,7 +99,7 @@ const CTA = () => {
                 duration: 0.8,
                 delay: 0.25,
               }}
-              className="mt-7 max-w-xl text-sm leading-7 text-white/70 md:text-base"
+              className="mt-7 max-w-xl text-l bold leading-7 text-white/70 md:text-base"
             >
               Whether it is a wedding, corporate gathering, public celebration,
               sporting event or adventure experience, let&apos;s create

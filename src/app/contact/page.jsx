@@ -35,7 +35,7 @@ export default function ContactPage() {
                 </span>
               </h1>
 
-              <p className="mt-8 max-w-2xl text-sm leading-7 text-[var(--satt-text-secondary)] md:text-base">
+              <p className="mt-8 max-w-2xl text-l bold leading-7 text-[var(--satt-text-secondary)] md:text-base">
                 Whether you're planning a corporate event, destination
                 wedding, festival, conference or celebration, tell us what
                 you're imagining. We'll help turn the idea into an experience
@@ -74,7 +74,7 @@ export default function ContactPage() {
                   </span>
                 </h2>
 
-                <p className="mt-6 max-w-md text-sm leading-7 text-[var(--satt-text-secondary)]">
+                <p className="mt-6 max-w-md text-l bold leading-7 text-[var(--satt-text-secondary)]">
                   Every great event begins with a conversation. Share a few
                   details with us and our team will get back to you to
                   understand your vision.
@@ -141,7 +141,7 @@ export default function ContactPage() {
                       Monday — Saturday
                     </p>
 
-                    <p className="mt-1 text-sm text-[var(--satt-text-secondary)]">
+                    <p className="mt-1 text-l bold text-[var(--satt-text-secondary)]">
                       10:00 AM — 7:00 PM
                     </p>
                   </div>
@@ -203,7 +203,7 @@ export default function ContactPage() {
                   Tell us your vision.
                 </h3>
 
-                <p className="mt-4 text-sm leading-7 text-[var(--satt-text-secondary)]">
+                <p className="mt-4 text-l bold leading-7 text-[var(--satt-text-secondary)]">
                   Share your event idea, requirements, expectations and
                   anything that matters to you.
                 </p>
@@ -223,7 +223,7 @@ export default function ContactPage() {
                   We shape the experience.
                 </h3>
 
-                <p className="mt-4 text-sm leading-7 text-[var(--satt-text-secondary)]">
+                <p className="mt-4 text-l bold leading-7 text-[var(--satt-text-secondary)]">
                   Our team works with you to develop the right concept,
                   experience and execution plan.
                 </p>
@@ -243,7 +243,7 @@ export default function ContactPage() {
                   We bring it to life.
                 </h3>
 
-                <p className="mt-4 text-sm leading-7 text-[var(--satt-text-secondary)]">
+                <p className="mt-4 text-l bold leading-7 text-[var(--satt-text-secondary)]">
                   From planning and production to the final moment, we take
                   care of the details that make the experience memorable.
                 </p>
@@ -276,7 +276,7 @@ export default function ContactPage() {
               </span>
             </h2>
 
-            <p className="mx-auto mt-7 max-w-xl text-sm leading-7 text-[var(--satt-text-secondary)]">
+            <p className="mx-auto mt-7 max-w-xl text-l bold leading-7 text-[var(--satt-text-secondary)]">
               Have an idea? Have a date? Or simply have a dream?
               Let's start with a conversation.
             </p>

@@ -187,7 +187,7 @@ const WhySattAbout = () => {
 
                 {/* Description */}
 
-                <p className="mt-4 text-sm leading-7 text-[var(--satt-text-secondary)]">
+                <p className="mt-4 text-l bold leading-7 text-[var(--satt-text-secondary)]">
                   {reason.description}
                 </p>
 

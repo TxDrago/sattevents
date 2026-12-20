@@ -134,7 +134,7 @@ const PartnersPage = () => {
               className="
                 mt-8
                 max-w-2xl
-                text-sm
+                text-l bold
                 leading-7
                 text-[var(--satt-text-secondary)]
                 md:text-base

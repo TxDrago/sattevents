@@ -42,7 +42,7 @@ const ServiceDetailCTA = ({ service }) => {
             {cta.title}
           </h2>
 
-          <p className="mx-auto mt-6 max-w-2xl text-sm leading-7 text-white/60 md:text-base">
+          <p className="mx-auto mt-6 max-w-2xl text-l bold leading-7 text-white/60 md:text-base">
             {cta.text}
           </p>
 

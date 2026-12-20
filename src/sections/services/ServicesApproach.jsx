@@ -80,7 +80,7 @@ const ServicesApproach = () => {
                       {step.title}
                     </h3>
 
-                    <p className="mt-3 max-w-xl text-sm leading-7 text-[var(--satt-text-secondary)]">
+                    <p className="mt-3 max-w-xl text-l bold leading-7 text-[var(--satt-text-secondary)]">
                       {step.text}
                     </p>
                   </div>

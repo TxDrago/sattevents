@@ -77,7 +77,7 @@ const HeroPanel = ({ event, isActive, onHover }) => {
             transition={{ duration: 0.35 }}
             className="overflow-hidden"
           >
-            <p className="max-w-md text-sm leading-6 text-white/80">
+            <p className="max-w-md text-l bold leading-6 text-white/80">
               {event.description}
             </p>
 

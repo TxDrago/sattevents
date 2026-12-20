@@ -115,7 +115,7 @@ const ExperienceElements = () => {
                     {item.title}
                   </h3>
 
-                  <p className="mt-3 text-sm leading-6 text-[var(--satt-text-secondary)]">
+                  <p className="mt-3 text-l bold leading-6 text-[var(--satt-text-secondary)]">
                     {item.text}
                   </p>
 

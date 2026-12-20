@@ -38,7 +38,7 @@ export default function EventsPage() {
                 </span>
               </h1>
 
-              <p className="mt-8 max-w-2xl text-sm leading-7 text-[var(--satt-text-secondary)] md:text-base">
+              <p className="mt-8 max-w-2xl text-l bold leading-7 text-[var(--satt-text-secondary)] md:text-base">
                 Explore selected event stories that showcase how ideas,
                 creativity, planning and execution come together to create
                 meaningful experiences.
@@ -97,7 +97,7 @@ export default function EventsPage() {
                           {event.title}
                         </h2>
 
-                        <p className="mt-3 max-w-xl text-sm leading-6 text-[var(--satt-text-secondary)]">
+                        <p className="mt-3 max-w-xl text-l bold leading-6 text-[var(--satt-text-secondary)]">
                           {event.description}
                         </p>
                       </div>

@@ -83,7 +83,7 @@ const WhySattExperience = () => {
               </span>
             </h2>
 
-            <p className="mt-6 max-w-xl text-sm leading-7 text-[var(--satt-text-secondary)]">
+            <p className="mt-6 max-w-xl text-l bold leading-7 text-[var(--satt-text-secondary)]">
               We believe the best events are not remembered because they were
               expensive or elaborate. They are remembered because they made
               people feel something.
@@ -114,7 +114,7 @@ const WhySattExperience = () => {
                       {item.title}
                     </h3>
 
-                    <p className="mt-3 text-sm leading-6 text-[var(--satt-text-secondary)]">
+                    <p className="mt-3 text-l bold leading-6 text-[var(--satt-text-secondary)]">
                       {item.text}
                     </p>
 

@@ -41,7 +41,7 @@ const GalleryBehindScenes = () => {
               </span>
             </h2>
 
-            <p className="mt-6 text-sm leading-7 text-[var(--satt-text-secondary)]">
+            <p className="mt-6 text-l bold leading-7 text-[var(--satt-text-secondary)]">
               The final event is only one part of the story. Behind every
               seamless experience are people, planning, production and hundreds
               of details coming together.

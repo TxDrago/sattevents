@@ -84,7 +84,7 @@ const MissionVision = () => {
                 />
               </div>
 
-              <p className="mt-5 max-w-lg text-sm leading-7 text-[var(--satt-text-secondary)] md:text-base">
+              <p className="mt-5 max-w-lg text-l bold leading-7 text-[var(--satt-text-secondary)] md:text-base">
                 To transform ideas into meaningful experiences through
                 thoughtful planning, creative design and seamless execution.
               </p>
@@ -140,7 +140,7 @@ const MissionVision = () => {
                 />
               </div>
 
-              <p className="mt-5 max-w-lg text-sm leading-7 text-[var(--satt-text-secondary)] md:text-base">
+              <p className="mt-5 max-w-lg text-l bold leading-7 text-[var(--satt-text-secondary)] md:text-base">
                 To become a trusted name in experience creation, known for
                 bringing imagination, emotion and unforgettable moments
                 together.

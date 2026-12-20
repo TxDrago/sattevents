@@ -18,7 +18,7 @@ const CapabilityServices = ({ capability }) => {
               {capability.services.title}
             </h2>
 
-            <p className="mt-6 max-w-md text-sm leading-7 text-[var(--satt-text-secondary)]">
+            <p className="mt-6 max-w-md text-l bold leading-7 text-[var(--satt-text-secondary)]">
               {capability.services.description}
             </p>
 
@@ -63,7 +63,7 @@ const CapabilityServices = ({ capability }) => {
                   {item.title}
                 </h3>
 
-                <p className="mt-3 text-sm leading-6 text-[var(--satt-text-secondary)]">
+                <p className="mt-3 text-l bold leading-6 text-[var(--satt-text-secondary)]">
                   {item.description}
                 </p>
               </motion.div>

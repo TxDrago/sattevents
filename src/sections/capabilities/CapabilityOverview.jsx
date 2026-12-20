@@ -24,7 +24,7 @@ const CapabilityOverview = ({ capability }) => {
               {overview.title}
             </h2>
 
-            <p className="mt-7 max-w-xl text-sm leading-7 text-[var(--satt-text-secondary)]">
+            <p className="mt-7 max-w-xl text-l bold leading-7 text-[var(--satt-text-secondary)]">
               {overview.text}
             </p>
           </motion.div>

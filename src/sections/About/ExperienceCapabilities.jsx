@@ -101,7 +101,7 @@ const ExperienceCapabilities = () => {
               </span>
             </h2>
 
-            <p className="mt-6 max-w-2xl text-sm leading-7 text-[var(--satt-text-secondary)] md:text-base md:leading-8">
+            <p className="mt-6 max-w-2xl text-l bold leading-7 text-[var(--satt-text-secondary)] md:text-base md:leading-8">
               We bring creative thinking, thoughtful planning and hands-on
               execution together to create experiences across different
               worlds of events.
@@ -187,7 +187,7 @@ const ExperienceCapabilities = () => {
                   </h3>
 
                   <div className="max-h-0 overflow-hidden opacity-0 transition-all duration-500 group-hover:mt-4 group-hover:max-h-32 group-hover:opacity-100">
-                    <p className="max-w-xl text-sm leading-6 text-white/75">
+                    <p className="max-w-xl text-l bold leading-6 text-white/75">
                       {item.description}
                     </p>
                   </div>

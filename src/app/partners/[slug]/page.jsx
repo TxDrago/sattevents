@@ -215,7 +215,7 @@ const PartnerDetailPage = async ({ params }) => {
 
                 <p
                   className="
-                    text-sm
+                    text-l bold
                     leading-8
                     text-[var(--satt-text-secondary)]
                     md:text-base
@@ -332,7 +332,7 @@ const PartnerDetailPage = async ({ params }) => {
                 mx-auto
                 mt-6
                 max-w-xl
-                text-sm
+                text-l bold
                 leading-8
                 text-[var(--satt-text-secondary)]
               "

@@ -66,7 +66,7 @@ const EventStoryHero = ({ event }) => {
                 initial={{ opacity: 0, y: 25 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.7, delay: 0.25 }}
-                className="mt-7 max-w-2xl text-sm leading-7 text-white/75 md:text-base"
+                className="mt-7 max-w-2xl text-l bold leading-7 text-white/75 md:text-base"
               >
                 {event.description}
               </motion.p>

@@ -36,7 +36,7 @@ const GalleryCTA = () => {
             </span>
           </h2>
 
-          <p className="mt-6 max-w-xl text-sm leading-7 text-white/70">
+          <p className="mt-6 max-w-xl text-l bold leading-7 text-white/70">
             Have an event in mind? Tell us what you're planning and let's
             create an experience worth remembering.
           </p>

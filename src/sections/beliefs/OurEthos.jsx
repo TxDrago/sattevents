@@ -52,13 +52,13 @@ const OurEthos = () => {
               </span>
             </h2>
 
-            <p className="mt-7 text-sm leading-7 text-[var(--satt-text-secondary)] md:text-base md:leading-8">
+            <p className="mt-7 text-l bold leading-7 text-[var(--satt-text-secondary)] md:text-base md:leading-8">
               At Satt, we believe every event begins with a feeling.
               Our work is about understanding that feeling and turning
               it into an environment people can experience.
             </p>
 
-            <p className="mt-5 text-sm leading-7 text-[var(--satt-text-secondary)] md:text-base md:leading-8">
+            <p className="mt-5 text-l bold leading-7 text-[var(--satt-text-secondary)] md:text-base md:leading-8">
               We value creativity, honesty, thoughtful planning and
               the small details that make a celebration feel personal.
             </p>

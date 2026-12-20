@@ -107,7 +107,7 @@ const SupportingCapabilities = () => {
                     {capability.title}
                   </h3>
 
-                  <p className="mt-3 text-sm leading-6 text-white/55">
+                  <p className="mt-3 text-l bold leading-6 text-white/55">
                     {capability.description}
                   </p>
 

@@ -35,13 +35,13 @@ const ExperienceIntroduction = () => {
               We design the feeling around them.
             </p>
 
-            <p className="mt-6 text-sm leading-7 text-[var(--satt-text-secondary)]">
+            <p className="mt-6 text-l bold leading-7 text-[var(--satt-text-secondary)]">
               Every experience begins with understanding people — what they
               expect, what inspires them and what they should remember when
               everything is over.
             </p>
 
-            <p className="mt-5 text-sm leading-7 text-[var(--satt-text-secondary)]">
+            <p className="mt-5 text-l bold leading-7 text-[var(--satt-text-secondary)]">
               From the first arrival to the final goodbye, SATT considers
               every touchpoint to create an environment where people feel
               connected, welcomed and part of something meaningful.

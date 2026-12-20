@@ -89,13 +89,13 @@ const StoryJourney = () => {
               delay: 0.15,
             }}
           >
-            <p className="max-w-xl text-sm leading-7 text-[var(--satt-text-secondary)] md:text-base md:leading-8">
+            <p className="max-w-xl text-l bold leading-7 text-[var(--satt-text-secondary)] md:text-base md:leading-8">
               Satt was born from a simple idea — that an event should be more
               than a gathering. It should have a feeling, a personality and a
               story of its own.
             </p>
 
-            <p className="mt-5 max-w-xl text-sm leading-7 text-[var(--satt-text-secondary)] md:text-base md:leading-8">
+            <p className="mt-5 max-w-xl text-l bold leading-7 text-[var(--satt-text-secondary)] md:text-base md:leading-8">
               Our journey is shaped by the experiences we create, the people
               we work with and the moments that stay with us long after the
               celebration ends.
@@ -243,7 +243,7 @@ const StoryJourney = () => {
                           {item.title}
                         </h4>
 
-                        <p className="mt-4 max-w-2xl text-sm leading-7 text-[var(--satt-text-secondary)] md:text-base md:leading-8">
+                        <p className="mt-4 max-w-2xl text-l bold leading-7 text-[var(--satt-text-secondary)] md:text-base md:leading-8">
                           {item.description}
                         </p>
 

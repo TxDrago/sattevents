@@ -89,7 +89,7 @@ const ExperienceCategories = () => {
                   {item.title}
                 </h3>
 
-                <p className="mt-4 text-sm leading-6 text-[var(--satt-text-secondary)]">
+                <p className="mt-4 text-l bold leading-6 text-[var(--satt-text-secondary)]">
                   {item.text}
                 </p>
               </div>

@@ -34,12 +34,12 @@ const OurPhilosophy = () => {
               </span>
             </h2>
 
-            <p className="mt-7 text-sm leading-7 text-[var(--satt-text-secondary)] md:text-base md:leading-8">
+            <p className="mt-7 text-l bold leading-7 text-[var(--satt-text-secondary)] md:text-base md:leading-8">
               We don't believe memorable experiences can be created
               from a fixed formula.
             </p>
 
-            <p className="mt-5 text-sm leading-7 text-[var(--satt-text-secondary)] md:text-base md:leading-8">
+            <p className="mt-5 text-l bold leading-7 text-[var(--satt-text-secondary)] md:text-base md:leading-8">
               Every event has its own personality. Our role is to
               discover it, shape it and give it a space to shine.
             </p>

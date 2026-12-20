@@ -40,7 +40,7 @@ const ServicesCTA = () => {
             </span>
           </h2>
 
-          <p className="mx-auto mt-6 max-w-xl text-sm leading-7 text-white/70">
+          <p className="mx-auto mt-6 max-w-xl text-l bold leading-7 text-white/70">
             Tell us what you're imagining. We'll help turn the idea into an
             experience worth remembering.
           </p>
