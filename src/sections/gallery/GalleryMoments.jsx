@@ -74,7 +74,7 @@ const GalleryMoments = () => {
                     {item.title}
                   </h3>
 
-                  <p className="mt-2 text-xs leading-5 text-white/70">
+                  <p className="mt-2 text-sm leading-5 text-white/70">
                     {item.text}
                   </p>
 

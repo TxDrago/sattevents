@@ -27,7 +27,7 @@ const socialLinks = [
 const TopBar = () => {
   return (
     <div className="hidden border-b border-[var(--satt-border)]/30 bg-[var(--satt-bg-primary)] lg:block">
-      <div className="mx-auto flex h-9 max-w-[1600px] items-center justify-between px-6 text-xs text-[var(--satt-text-secondary)] xl:px-10">
+      <div className="mx-auto flex h-9 max-w-[1600px] items-center justify-between px-6 text-sm text-[var(--satt-text-secondary)] xl:px-10">
 
         {/* Contact Information */}
         <div className="flex items-center gap-6">

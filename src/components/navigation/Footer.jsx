@@ -328,7 +328,7 @@ const Footer = () => {
                       <Link
                         key={capability.href}
                         href={capability.href}
-                        className="group flex w-fit items-center gap-2 text-xs text-white/60 transition-colors duration-300 hover:text-[var(--satt-gold-bright)]"
+                        className="group flex w-fit items-center gap-2 text-sm text-white/60 transition-colors duration-300 hover:text-[var(--satt-gold-bright)]"
                       >
                         {capability.title}
 

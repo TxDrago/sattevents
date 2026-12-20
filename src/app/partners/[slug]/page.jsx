@@ -244,7 +244,7 @@ const PartnerDetailPage = async ({ params }) => {
                   <p
                     className="
                       mt-3
-                      text-xs
+                      text-sm
                       uppercase
                       tracking-[0.08em]
                       leading-7

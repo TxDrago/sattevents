@@ -291,7 +291,7 @@ const ServicesShowcase = () => {
                   SLIDE NUMBER
               ================================================= */}
 
-              <div className="absolute right-6 top-6 text-xs tracking-[0.2em] text-white/80 md:right-8 md:top-8">
+              <div className="absolute right-6 top-6 text-sm tracking-[0.2em] text-white/80 md:right-8 md:top-8">
                 {String(active + 1).padStart(2, "0")} /{" "}
                 {String(experiences.length).padStart(2, "0")}
               </div>

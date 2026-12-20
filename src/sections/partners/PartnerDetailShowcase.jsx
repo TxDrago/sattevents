@@ -172,7 +172,7 @@ const PartnerDetailShowcase = ({ partner }) => {
                     {index + 1}
                   </span>
 
-                  <p className="mt-5 text-xs leading-6 text-[var(--satt-text-secondary)]">
+                  <p className="mt-5 text-sm leading-6 text-[var(--satt-text-secondary)]">
                     {step}
                   </p>
                 </motion.div>

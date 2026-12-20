@@ -150,7 +150,7 @@ const RecentWorks = () => {
                   {activeWork.title}
                 </h3>
 
-                <p className="mt-6 text-xs uppercase tracking-[0.2em] text-[var(--satt-gold-dark)]">
+                <p className="mt-6 text-sm uppercase tracking-[0.2em] text-[var(--satt-gold-dark)]">
                   {activeWork.location}
                 </p>
 

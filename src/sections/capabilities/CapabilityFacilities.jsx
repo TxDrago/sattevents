@@ -60,7 +60,7 @@ const CapabilityFacilities = ({ capability }) => {
                     />
                   </span>
 
-                  <span className="text-xs text-[var(--satt-text-primary)]">
+                  <span className="text-sm text-[var(--satt-text-primary)]">
                     {item}
                   </span>
                 </motion.div>
