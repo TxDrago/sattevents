@@ -28,7 +28,7 @@ const ServiceOverview = ({ service }) => {
 
             <div className="mt-8 h-px w-16 bg-[var(--satt-gold)]" />
 
-            <p className="mt-8 max-w-xl text-m leading-8 text-[var(--satt-text-secondary)] md:text-base">
+            <p className="mt-8 max-w-xl text-xl bold leading-8 text-[var(--satt-text-secondary)] md:text-base">
               {overview.text}
             </p>
           </motion.div>

@@ -34,7 +34,7 @@ const SupportingCapabilities = () => {
             </span>
           </h2>
 
-          <p className="mt-6 max-w-2xl text-m leading-7 text-white/60">
+          <p className="mt-6 max-w-2xl text-xl bold leading-7 text-white/60">
             From planning and production to artists, logistics and visual
             storytelling, our supporting capabilities bring every event
             together with precision.

@@ -22,7 +22,7 @@ const ServiceWhySatt = ({ service }) => {
               {whySatt.title}
             </h2>
 
-            <p className="mt-6 max-w-lg text-m leading-7 text-[var(--satt-text-secondary)]">
+            <p className="mt-6 max-w-lg text-xl bold leading-7 text-[var(--satt-text-secondary)]">
               {whySatt.text}
             </p>
           </div>

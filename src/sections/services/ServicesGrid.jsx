@@ -71,7 +71,7 @@ const ServicesGrid = () => {
                       {service.title}
                     </h3>
 
-                    <p className="mt-5 max-w-xl text-m leading-7 text-[var(--satt-text-secondary)]">
+                    <p className="mt-5 max-w-xl text-xl bold leading-7 text-[var(--satt-text-secondary)]">
                       {service.description}
                     </p>
                   </div>

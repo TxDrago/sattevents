@@ -99,7 +99,7 @@ const ServiceCapabilities = () => {
                 </span>
               </h2>
 
-              <p className="mt-6 max-w-xl text-m leading-7 text-[var(--satt-text-secondary)]">
+              <p className="mt-6 max-w-xl text-xl bold leading-7 text-[var(--satt-text-secondary)]">
                 Great events don't happen by chance. They are built through
                 thoughtful planning, creative thinking and attention to every
                 detail.

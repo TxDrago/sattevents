@@ -78,7 +78,7 @@ const ServicePlanning = ({ service }) => {
                 {item.title}
               </h3>
 
-              <p className="mt-4 text-m leading-7 text-[var(--satt-text-secondary)]">
+              <p className="mt-4 text-xl bold leading-7 text-[var(--satt-text-secondary)]">
                 {item.description}
               </p>
             </motion.div>
