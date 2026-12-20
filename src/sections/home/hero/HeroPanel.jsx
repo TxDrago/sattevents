@@ -59,9 +59,9 @@ const HeroPanel = ({ event, isActive, onHover }) => {
           }}
           transition={{ duration: 0.5 }}
         >
-          <span className="mb-3 block text-[10px] uppercase tracking-[0.3em] text-white/70">
+          {/* <span className="mb-3 block text-[10px] uppercase tracking-[0.3em] text-white/70">
             0{event.order}
-          </span>
+          </span> */}
 
           <h2 className="font-heading text-3xl leading-tight text-white sm:text-4xl xl:text-5xl">
             {event.shortTitle}
