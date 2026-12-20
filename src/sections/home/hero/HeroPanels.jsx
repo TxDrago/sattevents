@@ -47,11 +47,11 @@ const HeroPanels = () => {
         animate={{ opacity: 1 }}
         transition={{ delay: 1.2 }}
       >
-        <span>Explore</span>
+        {/* <span>Explore</span>
 
         <span className="h-px w-8 bg-[var(--satt-gold)]" />
 
-        <span>Scroll</span>
+        <span>Scroll</span> */}
       </motion.div>
     </section>
   );
