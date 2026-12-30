@@ -161,7 +161,7 @@ const Testimonials = () => {
                     {activeTestimonial.name}
                   </h3>
 
-                  <div className="mt-3 flex flex-wrap items-center gap-3 text-[9px] uppercase tracking-[0.18em] text-[var(--satt-text-secondary)]">
+                  <div className="mt-3 flex flex-wrap items-center gap-3 text-[10px] uppercase tracking-[0.18em] text-[var(--satt-text-secondary)]">
 
                     <span>
                       {activeTestimonial.role}
@@ -196,7 +196,7 @@ const Testimonials = () => {
                 {String(activeIndex + 1).padStart(2, "0")}
               </span>
 
-              <span className="text-[10px] text-[var(--satt-text-secondary)]">
+              <span className="text-[12px] text-[var(--satt-text-secondary)]">
                 / {String(testimonials.length).padStart(2, "0")}
               </span>
 

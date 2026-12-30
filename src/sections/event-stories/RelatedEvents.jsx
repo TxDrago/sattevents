@@ -68,7 +68,7 @@ const RelatedEvents = ({ event }) => {
 
                   <div className="flex items-start justify-between border-b border-[var(--satt-border)]/30 py-6">
                     <div>
-                      <span className="text-[9px] font-bold uppercase tracking-[0.2em] text-[var(--satt-gold-dark)]">
+                      <span className="text-[10px] font-bold uppercase tracking-[0.2em] text-[var(--satt-gold-dark)]">
                         {item.category}
                       </span>
 

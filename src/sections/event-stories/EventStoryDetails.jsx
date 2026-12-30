@@ -62,7 +62,7 @@ const EventStoryDetails = ({ event }) => {
                   }}
                   className="border-b border-[var(--satt-border)]/30 py-7 sm:px-6"
                 >
-                  <span className="text-[9px] font-bold uppercase tracking-[0.2em] text-[var(--satt-text-secondary)]">
+                  <span className="text-[10px] font-bold uppercase tracking-[0.2em] text-[var(--satt-text-secondary)]">
                     {item.label}
                   </span>
 

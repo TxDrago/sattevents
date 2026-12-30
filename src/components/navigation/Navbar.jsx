@@ -232,7 +232,7 @@ const Navbar = () => {
                   {/* HEADER */}
 
                   <div className="border-b border-[var(--satt-border)]/30 px-4 py-4">
-                    <p className="text-[9px] font-bold uppercase tracking-[0.28em] text-[var(--satt-gold-dark)]">
+                    <p className="text-[10px] font-bold uppercase tracking-[0.28em] text-[var(--satt-gold-dark)]">
                       Event Services
                     </p>
                   </div>
@@ -374,7 +374,7 @@ const Navbar = () => {
                 border border-[var(--satt-gold)]
                 bg-[var(--satt-gold)]
                 px-5 py-3
-                text-[10px] font-medium uppercase tracking-[0.13em]
+                text-[12px] font-medium uppercase tracking-[0.13em]
                 text-[var(--satt-text-primary)]
                 transition-all duration-300
                 hover:bg-[var(--satt-gold-dark)]

@@ -52,7 +52,7 @@ const WhySattExperience = () => {
 
               <div className="absolute bottom-7 left-7">
 
-                <span className="text-[9px] font-bold uppercase tracking-[0.3em] text-[var(--satt-gold)]">
+                <span className="text-[10px] font-bold uppercase tracking-[0.3em] text-[var(--satt-gold)]">
                   SATT
                 </span>
 
@@ -104,7 +104,7 @@ const WhySattExperience = () => {
                   className="flex gap-5 border-t border-[var(--satt-border)]/30 pt-6"
                 >
 
-                  {/* <span className="shrink-0 text-[9px] tracking-[0.2em] text-[var(--satt-gold)]">
+                  {/* <span className="shrink-0 text-[10px] tracking-[0.2em] text-[var(--satt-gold)]">
                     {item.number}
                   </span> */}
 

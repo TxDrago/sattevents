@@ -35,7 +35,7 @@ const RelatedServices = ({ service }) => {
 
           <Link
             href="/services"
-            className="group flex items-center gap-2 text-[10px] font-bold uppercase tracking-[0.2em] text-[var(--satt-gold-dark)]"
+            className="group flex items-center gap-2 text-[12px] font-bold uppercase tracking-[0.2em] text-[var(--satt-gold-dark)]"
           >
             View All Services
 
@@ -79,7 +79,7 @@ const RelatedServices = ({ service }) => {
 
                   <div className="absolute bottom-0 left-0 right-0 p-6 text-white">
 
-                    {/* <span className="text-[9px] tracking-[0.2em] text-[var(--satt-gold)]">
+                    {/* <span className="text-[10px] tracking-[0.2em] text-[var(--satt-gold)]">
                       {item.number}
                     </span> */}
 

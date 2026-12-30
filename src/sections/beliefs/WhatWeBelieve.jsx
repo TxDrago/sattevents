@@ -72,7 +72,7 @@ const WhatWeBelieve = () => {
               className="border-b border-[var(--satt-border)]/30 p-7 md:min-h-[300px] md:border-r md:p-8 lg:border-b-0"
             >
 
-              {/* <span className="text-[10px] tracking-[0.25em] text-[var(--satt-gold-dark)]">
+              {/* <span className="text-[12px] tracking-[0.25em] text-[var(--satt-gold-dark)]">
                 {belief.number}
               </span> */}
 

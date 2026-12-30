@@ -17,7 +17,7 @@ const RelatedCapabilities = ({ capability }) => {
     <section className="bg-[var(--satt-bg-secondary)] py-24 md:py-32">
       <div className="mx-auto max-w-[1600px] px-6 xl:px-10">
         <div>
-          <span className="text-[10px] font-bold uppercase tracking-[0.3em] text-[var(--satt-gold-dark)]">
+          <span className="text-[12px] font-bold uppercase tracking-[0.3em] text-[var(--satt-gold-dark)]">
             Explore More
           </span>
 
@@ -43,7 +43,7 @@ const RelatedCapabilities = ({ capability }) => {
 
               <div className="flex items-center justify-between border-b border-[var(--satt-border)]/30 py-5">
                 <div>
-                  {/* <span className="text-[9px] tracking-[0.2em] text-[var(--satt-gold)]">
+                  {/* <span className="text-[10px] tracking-[0.2em] text-[var(--satt-gold)]">
                     {item.number}
                   </span> */}
 

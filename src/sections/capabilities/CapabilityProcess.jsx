@@ -9,7 +9,7 @@ const CapabilityProcess = ({ capability }) => {
     <section className="bg-[var(--satt-bg-secondary)] py-24 md:py-32">
       <div className="mx-auto max-w-[1600px] px-6 xl:px-10">
         <div className="text-center">
-          <span className="text-[10px] font-bold uppercase tracking-[0.3em] text-[var(--satt-gold-dark)]">
+          <span className="text-[12px] font-bold uppercase tracking-[0.3em] text-[var(--satt-gold-dark)]">
             {process.eyebrow}
           </span>
 
@@ -31,7 +31,7 @@ const CapabilityProcess = ({ capability }) => {
               }}
               className="border-b border-[var(--satt-border)]/30 p-8 last:border-b-0 md:border-b-0 md:border-r md:p-12 md:last:border-r-0"
             >
-              {/* <span className="text-[10px] tracking-[0.2em] text-[var(--satt-gold)]">
+              {/* <span className="text-[12px] tracking-[0.2em] text-[var(--satt-gold)]">
                 {step.number}
               </span> */}
 

@@ -120,7 +120,7 @@ const GalleryGrid = () => {
 
               <div className="absolute bottom-5 left-5 opacity-0 transition-opacity duration-500 group-hover:opacity-100">
 
-                <span className="text-[9px] font-bold uppercase tracking-[0.2em] text-[var(--satt-gold)]">
+                <span className="text-[10px] font-bold uppercase tracking-[0.2em] text-[var(--satt-gold)]">
                   {item.category}
                 </span>
 

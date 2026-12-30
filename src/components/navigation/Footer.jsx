@@ -52,7 +52,7 @@ const Footer = () => {
             </span>
           </h2>
 
-          <p className="mt-6 max-w-2xl text-l bold leading-7 text-white/60 md:text-base md:leading-8">
+          <p className="mt-6 max-w-2xl text-l bold leading-7 text-white md:text-base md:leading-8">
             From intimate celebrations to grand productions, we bring
             together thoughtful design, immersive experiences and seamless
             execution to turn your vision into moments worth remembering.
@@ -78,7 +78,7 @@ const Footer = () => {
               delay: 0.1,
             }}
           >
-            <h3 className="text-[10px] uppercase tracking-[0.25em] text-[var(--satt-gold-bright)]">
+            <h3 className="text-[12px] uppercase tracking-[0.25em] text-[var(--satt-gold-bright)]">
               Explore
             </h3>
 
@@ -86,7 +86,7 @@ const Footer = () => {
 
               <Link
                 href="/"
-                className="group flex w-fit items-center gap-2 text-l bold text-white/60 transition-colors duration-300 hover:text-[var(--satt-gold-bright)]"
+                className="group flex w-fit items-center gap-2 text-l bold text-white transition-colors duration-300 hover:text-[var(--satt-gold-bright)]"
               >
                 Home
 
@@ -99,7 +99,7 @@ const Footer = () => {
 
               <Link
                 href="/about"
-                className="group flex w-fit items-center gap-2 text-l bold text-white/60 transition-colors duration-300 hover:text-[var(--satt-gold-bright)]"
+                className="group flex w-fit items-center gap-2 text-l bold text-white transition-colors duration-300 hover:text-[var(--satt-gold-bright)]"
               >
                 About Satt
 
@@ -112,7 +112,7 @@ const Footer = () => {
 
               <Link
                 href="/experiences"
-                className="group flex w-fit items-center gap-2 text-l bold text-white/60 transition-colors duration-300 hover:text-[var(--satt-gold-bright)]"
+                className="group flex w-fit items-center gap-2 text-l bold text-white transition-colors duration-300 hover:text-[var(--satt-gold-bright)]"
               >
                 Experiences
 
@@ -125,7 +125,7 @@ const Footer = () => {
 
               <Link
                 href="/services"
-                className="group flex w-fit items-center gap-2 text-l bold text-white/60 transition-colors duration-300 hover:text-[var(--satt-gold-bright)]"
+                className="group flex w-fit items-center gap-2 text-l bold text-white transition-colors duration-300 hover:text-[var(--satt-gold-bright)]"
               >
                 Services
 
@@ -138,7 +138,7 @@ const Footer = () => {
 
               <Link
                 href="/gallery"
-                className="group flex w-fit items-center gap-2 text-l bold text-white/60 transition-colors duration-300 hover:text-[var(--satt-gold-bright)]"
+                className="group flex w-fit items-center gap-2 text-l bold text-white transition-colors duration-300 hover:text-[var(--satt-gold-bright)]"
               >
                 Gallery
 
@@ -151,7 +151,7 @@ const Footer = () => {
 
               <Link
                 href="/contact"
-                className="group flex w-fit items-center gap-2 text-l bold text-white/60 transition-colors duration-300 hover:text-[var(--satt-gold-bright)]"
+                className="group flex w-fit items-center gap-2 text-l bold text-white transition-colors duration-300 hover:text-[var(--satt-gold-bright)]"
               >
                 Contact
 
@@ -178,7 +178,7 @@ const Footer = () => {
               delay: 0.2,
             }}
           >
-            <h3 className="text-[10px] uppercase tracking-[0.25em] text-[var(--satt-gold-bright)]">
+            <h3 className="text-[12px] uppercase tracking-[0.25em] text-[var(--satt-gold-bright)]">
               Services
             </h3>
 
@@ -188,7 +188,7 @@ const Footer = () => {
                 <Link
                   key={service.href}
                   href={service.href}
-                  className="group flex w-fit items-center gap-2 text-l bold text-white/60 transition-colors duration-300 hover:text-[var(--satt-gold-bright)]"
+                  className="group flex w-fit items-center gap-2 text-l bold text-white transition-colors duration-300 hover:text-[var(--satt-gold-bright)]"
                 >
                   {service.title}
 
@@ -202,7 +202,7 @@ const Footer = () => {
 
               <Link
                 href="/services"
-                className="mt-2 flex w-fit items-center gap-2 text-[10px] font-bold uppercase tracking-[0.2em] text-[var(--satt-gold-bright)]"
+                className="mt-2 flex w-fit items-center gap-2 text-[12px] font-bold uppercase tracking-[0.2em] text-[var(--satt-gold-bright)]"
               >
                 View All Services
 
@@ -228,7 +228,7 @@ const Footer = () => {
               delay: 0.3,
             }}
           >
-            <h3 className="text-[10px] uppercase tracking-[0.25em] text-[var(--satt-gold-bright)]">
+            <h3 className="text-[12px] uppercase tracking-[0.25em] text-[var(--satt-gold-bright)]">
               Contact
             </h3>
 
@@ -251,7 +251,7 @@ const Footer = () => {
                   />
 
                   <div>
-                    <p className="text-[9px] uppercase tracking-[0.2em] text-white/40">
+                    <p className="text-[10px] uppercase tracking-[0.2em] text-white">
                       Address
                     </p>
 
@@ -281,7 +281,7 @@ const Footer = () => {
                   />
 
                   <div>
-                    <p className="text-[9px] uppercase tracking-[0.2em] text-white/40">
+                    <p className="text-[10px] uppercase tracking-[0.2em] text-white">
                       Mobile
                     </p>
 
@@ -304,7 +304,7 @@ const Footer = () => {
                   />
 
                   <div>
-                    <p className="text-[9px] uppercase tracking-[0.2em] text-white/40">
+                    <p className="text-[10px] uppercase tracking-[0.2em] text-white">
                       Email
                     </p>
 
@@ -318,7 +318,7 @@ const Footer = () => {
 
                 {/* <div className="pt-3">
 
-                  <p className="text-[9px] uppercase tracking-[0.2em] text-white/40">
+                  <p className="text-[10px] uppercase tracking-[0.2em] text-white">
                     Capabilities
                   </p>
 
@@ -328,7 +328,7 @@ const Footer = () => {
                       <Link
                         key={capability.href}
                         href={capability.href}
-                        className="group flex w-fit items-center gap-2 text-sm text-white/60 transition-colors duration-300 hover:text-[var(--satt-gold-bright)]"
+                        className="group flex w-fit items-center gap-2 text-sm text-white transition-colors duration-300 hover:text-[var(--satt-gold-bright)]"
                       >
                         {capability.title}
 
@@ -342,7 +342,7 @@ const Footer = () => {
 
                     <Link
                       href="/capabilities"
-                      className="mt-1 text-[9px] font-bold uppercase tracking-[0.2em] text-[var(--satt-gold-bright)]"
+                      className="mt-1 text-[10px] font-bold uppercase tracking-[0.2em] text-[var(--satt-gold-bright)]"
                     >
                       View All Capabilities
                     </Link>
@@ -386,7 +386,7 @@ const Footer = () => {
 
         <div className="flex flex-col gap-6 border-t border-[var(--satt-gold)]/30 pt-7 md:flex-row md:items-center md:justify-between">
 
-          <p className="text-[9px] uppercase tracking-[0.18em] text-white/40">
+          <p className="text-[10px] uppercase tracking-[0.18em] text-white">
             © {new Date().getFullYear()} SATT EVENT PLANNERS. ALL RIGHTS RESERVED.
           </p>
 
@@ -394,14 +394,14 @@ const Footer = () => {
 
             <Link
               href="/events"
-              className="text-[9px] uppercase tracking-[0.2em] text-white/40 transition-colors duration-300 hover:text-[var(--satt-gold-bright)]"
+              className="text-[10px] uppercase tracking-[0.2em] text-white transition-colors duration-300 hover:text-[var(--satt-gold-bright)]"
             >
               Event Stories
             </Link>
 
             <Link
               href="/contact"
-              className="text-[9px] uppercase tracking-[0.2em] text-white/40 transition-colors duration-300 hover:text-[var(--satt-gold-bright)]"
+              className="text-[10px] uppercase tracking-[0.2em] text-white transition-colors duration-300 hover:text-[var(--satt-gold-bright)]"
             >
               Plan Your Event
             </Link>

@@ -10,7 +10,7 @@ const CapabilityGallery = ({ capability }) => {
       <div className="mx-auto max-w-[1600px] px-6 xl:px-10">
         <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <div>
-            <span className="text-[10px] font-bold uppercase tracking-[0.3em] text-[var(--satt-gold-dark)]">
+            <span className="text-[12px] font-bold uppercase tracking-[0.3em] text-[var(--satt-gold-dark)]">
               {gallery.eyebrow}
             </span>
 

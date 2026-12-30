@@ -68,7 +68,7 @@ const EventStoryObjective = ({ event }) => {
                   key={`${point}-${index}`}
                   className="flex items-center gap-4 border-b border-[var(--satt-border)]/30 pb-4"
                 >
-                  <span className="text-[9px] tracking-[0.15em] text-[var(--satt-gold)]">
+                  <span className="text-[10px] tracking-[0.15em] text-[var(--satt-gold)]">
                     {/* {String(index + 1).padStart(2, "0")} */}
                   </span>
 

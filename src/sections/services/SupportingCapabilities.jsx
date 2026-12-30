@@ -34,7 +34,7 @@ const SupportingCapabilities = () => {
             </span>
           </h2>
 
-          <p className="mt-6 max-w-2xl text-xl bold leading-7 text-white/60">
+          <p className="mt-6 max-w-2xl text-xl bold leading-7 text-white">
             From planning and production to artists, logistics and visual
             storytelling, our supporting capabilities bring every event
             together with precision.
@@ -82,7 +82,7 @@ const SupportingCapabilities = () => {
                   {/* Number */}
 
                   <div className="absolute left-5 top-5">
-                    {/* <span className="text-[9px] tracking-[0.2em] text-white/80">
+                    {/* <span className="text-[10px] tracking-[0.2em] text-white/80">
                       {capability.number}
                     </span> */}
                   </div>
@@ -107,11 +107,11 @@ const SupportingCapabilities = () => {
                     {capability.title}
                   </h3>
 
-                  <p className="mt-3 text-l bold leading-6 text-white/55">
+                  <p className="mt-3 text-l bold leading-6 text-white">
                     {capability.description}
                   </p>
 
-                  <div className="mt-6 flex items-center gap-2 text-[9px] font-bold uppercase tracking-[0.2em] text-[var(--satt-gold)]">
+                  <div className="mt-6 flex items-center gap-2 text-[10px] font-bold uppercase tracking-[0.2em] text-[var(--satt-gold)]">
                     Explore Capability
 
                     <ArrowUpRight

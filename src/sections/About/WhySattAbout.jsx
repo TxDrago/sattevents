@@ -123,7 +123,7 @@ const WhySattAbout = () => {
 
             <div className="absolute bottom-8 left-8 max-w-xl md:bottom-12 md:left-12">
 
-              <span className="text-[9px] font-medium uppercase tracking-[0.3em] text-[var(--satt-gold-bright)]">
+              <span className="text-[10px] font-medium uppercase tracking-[0.3em] text-[var(--satt-gold-bright)]">
                 The Satt Difference
               </span>
 
@@ -167,7 +167,7 @@ const WhySattAbout = () => {
 
                 <div className="flex items-start justify-between">
 
-                  {/* <span className="text-[10px] font-medium tracking-[0.25em] text-[var(--satt-gold-dark)]">
+                  {/* <span className="text-[12px] font-medium tracking-[0.25em] text-[var(--satt-gold-dark)]">
                     {reason.number}
                   </span> */}
 

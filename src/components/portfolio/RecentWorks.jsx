@@ -73,7 +73,7 @@ const RecentWorks = () => {
             whileInView={{ opacity: 1 }}
             viewport={{ once: true }}
             transition={{ duration: 0.7, delay: 0.2 }}
-            className="group inline-flex w-fit items-center gap-3 border-b border-[var(--satt-gold)] pb-2 text-[10px] uppercase tracking-[0.2em] text-[var(--satt-text-primary)]"
+            className="group inline-flex w-fit items-center gap-3 border-b border-[var(--satt-gold)] pb-2 text-[12px] uppercase tracking-[0.2em] text-[var(--satt-text-primary)]"
           >
             View All Works
             <ArrowUpRight
@@ -119,7 +119,7 @@ const RecentWorks = () => {
                 transition={{ duration: 0.4 }}
                 className="absolute bottom-7 left-7 md:bottom-10 md:left-10"
               >
-                <span className="border border-white/50 px-4 py-2 text-[9px] uppercase tracking-[0.2em] text-white backdrop-blur-sm">
+                <span className="border border-white/50 px-4 py-2 text-[10px] uppercase tracking-[0.2em] text-white backdrop-blur-sm">
                   {activeWork.category}
                 </span>
               </motion.div>
@@ -137,11 +137,11 @@ const RecentWorks = () => {
                 transition={{ duration: 0.5 }}
               >
                 <div className="flex items-center justify-between border-b border-[var(--satt-border)]/30 pb-5">
-                  <span className="text-[10px] uppercase tracking-[0.25em] text-[var(--satt-gold-dark)]">
+                  <span className="text-[12px] uppercase tracking-[0.25em] text-[var(--satt-gold-dark)]">
                     {String(activeWork.id).padStart(2, "0")}
                   </span>
 
-                  <span className="text-[10px] uppercase tracking-[0.2em] text-[var(--satt-text-secondary)]">
+                  <span className="text-[12px] uppercase tracking-[0.2em] text-[var(--satt-text-secondary)]">
                     {activeWork.year}
                   </span>
                 </div>
@@ -164,7 +164,7 @@ const RecentWorks = () => {
             <div className="mt-14">
               {/* Progress */}
               <div className="mb-7 flex items-center gap-4">
-                <span className="text-[10px] text-[var(--satt-text-secondary)]">
+                <span className="text-[12px] text-[var(--satt-text-secondary)]">
                   {String(activeIndex + 1).padStart(2, "0")}
                 </span>
 
@@ -178,7 +178,7 @@ const RecentWorks = () => {
                   />
                 </div>
 
-                <span className="text-[10px] text-[var(--satt-text-secondary)]">
+                <span className="text-[12px] text-[var(--satt-text-secondary)]">
                   {String(works.length).padStart(2, "0")}
                 </span>
               </div>

@@ -54,7 +54,7 @@ const ServiceFacilities = ({ service }) => {
                 {facilities.title}
               </h2>
 
-              <p className="mt-6 max-w-xl text-l bold leading-7 text-white/55">
+              <p className="mt-6 max-w-xl text-l bold leading-7 text-white">
                 {facilities.description}
               </p>
             </motion.div>
@@ -80,7 +80,7 @@ const ServiceFacilities = ({ service }) => {
                     className="shrink-0 text-[var(--satt-gold)]"
                   />
 
-                  <span className="text-[11px] uppercase tracking-[0.06em] text-white/70">
+                  <span className="text-[11px] uppercase tracking-[0.06em] text-white">
                     {item}
                   </span>
                 </motion.div>

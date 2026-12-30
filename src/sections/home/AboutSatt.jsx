@@ -56,14 +56,14 @@ const AboutSatt = () => {
             className="lg:pt-16"
           >
             <div className="border-l border-[var(--satt-border)] pl-6 md:pl-8">
-              <p className="font-body text-base leading-8 text-[var(--satt-text-secondary)] md:text-lg">
+              <p className="font-body text-base leading-8 text-[var(--satt-text-secondary)] text-lg">
                 At Satt Event Planners, we believe an event is more than a
                 gathering. It is a collection of moments, emotions and
                 experiences that stay with people long after the occasion is
                 over.
               </p>
 
-              <p className="font-body mt-6 text-base leading-8 text-[var(--satt-text-secondary)] md:text-lg">
+              <p className="font-body mt-6 text-base leading-8 text-[var(--satt-text-secondary)] text-lg">
                 From intimate celebrations to large-scale experiences, we
                 bring thoughtful planning, creative ideas and seamless
                 execution together to create events that feel personal,
@@ -72,7 +72,7 @@ const AboutSatt = () => {
 
               <Link
                 href="/about"
-                className="group mt-8 inline-flex items-center gap-3 border-b border-[var(--satt-gold)] pb-2 text-[10px] uppercase tracking-[0.22em] text-[var(--satt-text-primary)] transition-colors hover:text-[var(--satt-gold-dark)]"
+                className="group mt-8 inline-flex items-center gap-3 border-b border-[var(--satt-gold)] pb-2 text-[12px] uppercase tracking-[0.22em] text-[var(--satt-text-primary)] transition-colors hover:text-[var(--satt-gold-dark)]"
               >
                 Discover Satt
 
@@ -106,7 +106,7 @@ const AboutSatt = () => {
               </span>
             </p>
 
-            <span className="text-[10px] uppercase tracking-[0.25em] text-[var(--satt-text-secondary)]">
+            <span className="text-[12px] uppercase tracking-[0.25em] text-[var(--satt-text-secondary)]">
               Satt Event Planners
             </span>
 

@@ -81,7 +81,7 @@ const ExperienceCategories = () => {
               </div>
 
               <div className="p-7 md:p-8">
-                {/* <span className="text-[9px] tracking-[0.2em] text-[var(--satt-gold)]">
+                {/* <span className="text-[10px] tracking-[0.2em] text-[var(--satt-gold)]">
                   {item.number}
                 </span> */}
 

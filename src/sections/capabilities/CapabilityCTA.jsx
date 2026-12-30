@@ -19,7 +19,7 @@ const CapabilityCTA = ({ capability }) => {
         >
           <div className="absolute left-1/2 top-0 h-px w-32 -translate-x-1/2 bg-[var(--satt-gold)]" />
 
-          <span className="text-[10px] font-bold uppercase tracking-[0.3em] text-[var(--satt-gold)]">
+          <span className="text-[12px] font-bold uppercase tracking-[0.3em] text-[var(--satt-gold)]">
             {cta.eyebrow}
           </span>
 
@@ -27,7 +27,7 @@ const CapabilityCTA = ({ capability }) => {
             {cta.title}
           </h2>
 
-          <p className="mx-auto mt-6 max-w-2xl text-l bold leading-7 text-white/60">
+          <p className="mx-auto mt-6 max-w-2xl text-l bold leading-7 text-white">
             {cta.text}
           </p>
 

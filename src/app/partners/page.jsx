@@ -221,7 +221,7 @@ const PartnersPage = () => {
             whitespace-nowrap
             px-5
             py-4
-            text-[10px]
+            text-[12px]
             font-bold
             uppercase
             tracking-[0.16em]

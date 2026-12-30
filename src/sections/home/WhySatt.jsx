@@ -92,7 +92,7 @@ const WhySatt = () => {
           transition={{ duration: 0.8, delay: 0.1 }}
           className="mt-12 max-w-2xl lg:ml-[25%]"
         >
-          <p className="font-body text-base leading-8 text-[var(--satt-text-secondary)] md:text-lg">
+          <p className="font-body text-base leading-8 text-[var(--satt-text-secondary)] text-lg">
             Great events don't happen by accident. They are shaped by
             thoughtful decisions, meaningful ideas and careful execution.
             That's where we come in.
@@ -118,7 +118,7 @@ const WhySatt = () => {
               >
                 {/* Number */}
                 <div className="flex items-center justify-between">
-                  {/* <span className="text-[10px] tracking-[0.2em] text-[var(--satt-gold-dark)]">
+                  {/* <span className="text-[12px] tracking-[0.2em] text-[var(--satt-gold-dark)]">
                     {reason.number}
                   </span> */}
 
@@ -159,7 +159,7 @@ const WhySatt = () => {
             Thoughtfully planned. beautifully experienced.
           </p>
 
-          <span className="text-[9px] uppercase tracking-[0.25em] text-[var(--satt-text-secondary)]">
+          <span className="text-[10px] uppercase tracking-[0.25em] text-[var(--satt-text-secondary)]">
             Satt Event Planners
           </span>
         </motion.div>

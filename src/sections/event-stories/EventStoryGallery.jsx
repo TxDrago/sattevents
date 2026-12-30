@@ -36,7 +36,7 @@ const EventStoryGallery = ({ event }) => {
             )}
           </div>
 
-          <span className="text-[9px] uppercase tracking-[0.2em] text-[var(--satt-text-secondary)]">
+          <span className="text-[10px] uppercase tracking-[0.2em] text-[var(--satt-text-secondary)]">
             {images.length} Moments
           </span>
         </div>
@@ -76,7 +76,7 @@ const EventStoryGallery = ({ event }) => {
                 <div className="absolute inset-0 bg-black/0 transition-colors duration-500 group-hover:bg-black/20" />
 
                 <div className="absolute bottom-5 left-5">
-                  <span className="text-[9px] tracking-[0.2em] text-white opacity-0 transition-opacity duration-300 group-hover:opacity-100">
+                  <span className="text-[10px] tracking-[0.2em] text-white opacity-0 transition-opacity duration-300 group-hover:opacity-100">
                     {/* {String(index + 1).padStart(2, "0")} */}
                   </span>
                 </div>

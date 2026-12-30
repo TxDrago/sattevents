@@ -61,7 +61,7 @@ const ExperienceElements = () => {
               <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent" />
 
               <div className="absolute bottom-7 left-7 right-7">
-                <span className="text-[9px] font-bold uppercase tracking-[0.3em] text-[var(--satt-gold)]">
+                <span className="text-[10px] font-bold uppercase tracking-[0.3em] text-[var(--satt-gold)]">
                   The Details Matter
                 </span>
 
@@ -107,7 +107,7 @@ const ExperienceElements = () => {
                   className="border-t border-[var(--satt-border)]/40 pt-5"
                 >
 
-                  {/* <span className="text-[9px] tracking-[0.2em] text-[var(--satt-gold)]">
+                  {/* <span className="text-[10px] tracking-[0.2em] text-[var(--satt-gold)]">
                     {item.number}
                   </span> */}
 

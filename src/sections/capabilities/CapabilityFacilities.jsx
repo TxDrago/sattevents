@@ -27,7 +27,7 @@ const CapabilityFacilities = ({ capability }) => {
 
           {/* Content */}
           <div>
-            <span className="text-[10px] font-bold uppercase tracking-[0.3em] text-[var(--satt-gold-dark)]">
+            <span className="text-[12px] font-bold uppercase tracking-[0.3em] text-[var(--satt-gold-dark)]">
               {facilities.eyebrow}
             </span>
 

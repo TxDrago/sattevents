@@ -10,7 +10,7 @@ const CapabilityServices = ({ capability }) => {
         <div className="grid gap-16 lg:grid-cols-[0.65fr_1.35fr]">
           {/* Left */}
           <div>
-            <span className="text-[10px] font-bold uppercase tracking-[0.3em] text-[var(--satt-gold-dark)]">
+            <span className="text-[12px] font-bold uppercase tracking-[0.3em] text-[var(--satt-gold-dark)]">
               {capability.services.eyebrow}
             </span>
 
@@ -48,7 +48,7 @@ const CapabilityServices = ({ capability }) => {
                 className="group border-t border-[var(--satt-border)]/30 py-7"
               >
                 <div className="flex items-start justify-between gap-4">
-                  {/* <span className="text-[9px] tracking-[0.2em] text-[var(--satt-gold)]">
+                  {/* <span className="text-[10px] tracking-[0.2em] text-[var(--satt-gold)]">
                     {item.number}
                   </span> */}
 

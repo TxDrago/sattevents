@@ -83,7 +83,7 @@ const EventStoryVideo = ({ event }) => {
 
                 <div className="border-b border-[var(--satt-border)]/30 py-5">
                   <div className="flex items-center gap-3">
-                    <span className="text-[9px] tracking-[0.2em] text-[var(--satt-gold)]">
+                    <span className="text-[10px] tracking-[0.2em] text-[var(--satt-gold)]">
                       {/* {String(index + 1).padStart(2, "0")} */}
                     </span>
 

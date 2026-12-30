@@ -44,7 +44,7 @@ const AboutCTA = () => {
 
        <Link
   href="/contact"
-  className="relative mx-auto mt-8 inline-flex items-center gap-4 border border-[var(--satt-gold)] px-7 py-3.5 text-[10px] font-medium uppercase tracking-[0.22em] !text-white transition-all duration-300 hover:bg-[var(--satt-gold)] hover:!text-[var(--satt-text-primary)]"
+  className="relative mx-auto mt-8 inline-flex items-center gap-4 border border-[var(--satt-gold)] px-7 py-3.5 text-[12px] font-medium uppercase tracking-[0.22em] !text-white transition-all duration-300 hover:bg-[var(--satt-gold)] hover:!text-[var(--satt-text-primary)]"
 >
   Start a Conversation
 

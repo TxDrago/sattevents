@@ -22,7 +22,7 @@ const GalleryFilters = ({ activeFilter, onFilterChange }) => {
             key={filter}
             type="button"
             onClick={() => onFilterChange(filter)}
-            className={`whitespace-nowrap border px-5 py-3 text-[10px] font-bold uppercase tracking-[0.15em] transition-all duration-300 ${
+            className={`whitespace-nowrap border px-5 py-3 text-[12px] font-bold uppercase tracking-[0.15em] transition-all duration-300 ${
               active
                 ? "border-[var(--satt-gold)] bg-[var(--satt-gold)] text-[var(--satt-text-primary)]"
                 : "border-[var(--satt-border)]/40 hover:border-[var(--satt-gold)]"

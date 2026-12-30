@@ -251,7 +251,7 @@ const ServiceGallery = ({ service }) => {
                     bg-black/40
                     px-3
                     py-2
-                    text-[9px]
+                    text-[10px]
                     tracking-[0.2em]
                     text-white
                     backdrop-blur-sm

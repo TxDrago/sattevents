@@ -28,13 +28,13 @@ const CapabilityDetailHero = ({ capability }) => {
             transition={{ duration: 0.6 }}
             className="mb-6 flex items-center gap-4"
           >
-            <span className="text-[10px] font-bold uppercase tracking-[0.3em] text-[var(--satt-gold)]">
+            <span className="text-[12px] font-bold uppercase tracking-[0.3em] text-[var(--satt-gold)]">
               Supporting Capability
             </span>
 
             <span className="h-px w-12 bg-[var(--satt-gold)]" />
 
-            {/* <span className="text-[10px] tracking-[0.2em] text-white/70">
+            {/* <span className="text-[12px] tracking-[0.2em] text-white">
               {capability.number}
             </span> */}
           </motion.div>
@@ -82,9 +82,9 @@ const CapabilityDetailHero = ({ capability }) => {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 0.8 }}
-          className="absolute bottom-8 right-6 hidden items-center gap-3 text-white/60 xl:flex"
+          className="absolute bottom-8 right-6 hidden items-center gap-3 text-white xl:flex"
         >
-          <span className="text-[9px] uppercase tracking-[0.25em]">
+          <span className="text-[10px] uppercase tracking-[0.25em]">
             Explore Capability
           </span>
 

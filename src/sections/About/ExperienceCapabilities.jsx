@@ -160,7 +160,7 @@ const ExperienceCapabilities = () => {
 
                 {/* Number */}
 
-                {/* <span className="absolute left-6 top-6 text-[10px] font-medium tracking-[0.25em] text-[var(--satt-gold-bright)]">
+                {/* <span className="absolute left-6 top-6 text-[12px] font-medium tracking-[0.25em] text-[var(--satt-gold-bright)]">
                   {item.number}
                 </span> */}
 
@@ -178,7 +178,7 @@ const ExperienceCapabilities = () => {
 
                 <div className="absolute bottom-0 left-0 right-0 p-7 md:p-9">
 
-                  <p className="text-[9px] font-medium uppercase tracking-[0.25em] text-[var(--satt-gold-bright)]">
+                  <p className="text-[10px] font-medium uppercase tracking-[0.25em] text-[var(--satt-gold-bright)]">
                     {item.subtitle}
                   </p>
 

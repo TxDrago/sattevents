@@ -63,7 +63,7 @@ export default function ContactPage() {
 
               <div>
 
-                <span className="text-[10px] font-bold uppercase tracking-[0.3em] text-[var(--satt-gold-dark)]">
+                <span className="text-[12px] font-bold uppercase tracking-[0.3em] text-[var(--satt-gold-dark)]">
                   Start a Conversation
                 </span>
 
@@ -88,7 +88,7 @@ export default function ContactPage() {
                   {/* EMAIL */}
 
                   <div>
-                    <span className="text-[9px] font-bold uppercase tracking-[0.25em] text-[var(--satt-gold-dark)]">
+                    <span className="text-[10px] font-bold uppercase tracking-[0.25em] text-[var(--satt-gold-dark)]">
                       Email
                     </span>
 
@@ -104,7 +104,7 @@ export default function ContactPage() {
                   {/* PHONE */}
 
                   <div>
-                    <span className="text-[9px] font-bold uppercase tracking-[0.25em] text-[var(--satt-gold-dark)]">
+                    <span className="text-[10px] font-bold uppercase tracking-[0.25em] text-[var(--satt-gold-dark)]">
                       Phone
                     </span>
 
@@ -120,7 +120,7 @@ export default function ContactPage() {
                   {/* LOCATION */}
 
                   <div>
-                    <span className="text-[9px] font-bold uppercase tracking-[0.25em] text-[var(--satt-gold-dark)]">
+                    <span className="text-[10px] font-bold uppercase tracking-[0.25em] text-[var(--satt-gold-dark)]">
                       Based In
                     </span>
 
@@ -133,7 +133,7 @@ export default function ContactPage() {
                   {/* HOURS */}
 
                   <div>
-                    <span className="text-[9px] font-bold uppercase tracking-[0.25em] text-[var(--satt-gold-dark)]">
+                    <span className="text-[10px] font-bold uppercase tracking-[0.25em] text-[var(--satt-gold-dark)]">
                       Working Hours
                     </span>
 
@@ -175,7 +175,7 @@ export default function ContactPage() {
 
             <div className="max-w-3xl">
 
-              <span className="text-[10px] font-bold uppercase tracking-[0.3em] text-[var(--satt-gold-dark)]">
+              <span className="text-[12px] font-bold uppercase tracking-[0.3em] text-[var(--satt-gold-dark)]">
                 What Happens Next
               </span>
 
@@ -195,7 +195,7 @@ export default function ContactPage() {
 
               <div className="border-t border-[var(--satt-gold)] pt-6">
 
-                {/* <span className="text-[10px] tracking-[0.2em] text-[var(--satt-gold-dark)]">
+                {/* <span className="text-[12px] tracking-[0.2em] text-[var(--satt-gold-dark)]">
                   01
                 </span> */}
 
@@ -215,7 +215,7 @@ export default function ContactPage() {
 
               <div className="border-t border-[var(--satt-gold)] pt-6">
 
-                {/* <span className="text-[10px] tracking-[0.2em] text-[var(--satt-gold-dark)]">
+                {/* <span className="text-[12px] tracking-[0.2em] text-[var(--satt-gold-dark)]">
                   02
                 </span> */}
 
@@ -235,7 +235,7 @@ export default function ContactPage() {
 
               <div className="border-t border-[var(--satt-gold)] pt-6">
 
-                {/* <span className="text-[10px] tracking-[0.2em] text-[var(--satt-gold-dark)]">
+                {/* <span className="text-[12px] tracking-[0.2em] text-[var(--satt-gold-dark)]">
                   03
                 </span> */}
 
@@ -265,7 +265,7 @@ export default function ContactPage() {
 
           <div className="mx-auto max-w-[1200px] px-6 text-center">
 
-            <span className="text-[10px] font-bold uppercase tracking-[0.3em] text-[var(--satt-gold-dark)]">
+            <span className="text-[12px] font-bold uppercase tracking-[0.3em] text-[var(--satt-gold-dark)]">
               Your Event Starts Here
             </span>
 

@@ -59,7 +59,7 @@ const HeroPanel = ({ event, isActive, onHover }) => {
           }}
           transition={{ duration: 0.5 }}
         >
-          {/* <span className="mb-3 block text-[10px] uppercase tracking-[0.3em] text-white/70">
+          {/* <span className="mb-3 block text-[12px] uppercase tracking-[0.3em] text-white">
             0{event.order}
           </span> */}
 
@@ -83,7 +83,7 @@ const HeroPanel = ({ event, isActive, onHover }) => {
 
             <Link
               href={event.href}
-              className="mt-5 inline-flex items-center gap-3 border border-[var(--satt-gold)] bg-[var(--satt-gold)] px-5 py-3 text-[10px] uppercase tracking-[0.2em] text-[var(--satt-text-primary)] transition-colors hover:bg-[var(--satt-gold-dark)] hover:text-white"
+              className="mt-5 inline-flex items-center gap-3 border border-[var(--satt-gold)] bg-[var(--satt-gold)] px-5 py-3 text-[12px] uppercase tracking-[0.2em] text-[var(--satt-text-primary)] transition-colors hover:bg-[var(--satt-gold-dark)] hover:text-white"
             >
               Explore
               <ArrowUpRight size={14} />

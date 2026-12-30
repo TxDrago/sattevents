@@ -82,7 +82,7 @@ const EventStoryHero = ({ event }) => {
             >
               <a
                 href="#event-overview"
-                className="group flex h-24 w-24 flex-col items-center justify-center rounded-full border border-white/30 text-[9px] uppercase tracking-[0.18em] transition-all duration-500 hover:border-[var(--satt-gold)] hover:bg-[var(--satt-gold)] hover:text-black"
+                className="group flex h-24 w-24 flex-col items-center justify-center rounded-full border border-white/30 text-[10px] uppercase tracking-[0.18em] transition-all duration-500 hover:border-[var(--satt-gold)] hover:bg-[var(--satt-gold)] hover:text-black"
               >
                 <span>Explore</span>
 
@@ -101,7 +101,7 @@ const EventStoryHero = ({ event }) => {
       <div className="absolute bottom-6 right-6 z-20 hidden md:block xl:right-10">
         <Link
           href="/events"
-          className="group flex items-center gap-3 text-[9px] font-bold uppercase tracking-[0.2em] text-white/70 transition-colors hover:text-white"
+          className="group flex items-center gap-3 text-[10px] font-bold uppercase tracking-[0.2em] text-white transition-colors hover:text-white"
         >
           All Event Stories
 

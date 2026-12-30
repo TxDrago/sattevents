@@ -69,7 +69,7 @@ const ServicesApproach = () => {
                 >
                   {/* NUMBER */}
 
-                  {/* <span className="text-[10px] tracking-[0.2em] text-[var(--satt-gold)]">
+                  {/* <span className="text-[12px] tracking-[0.2em] text-[var(--satt-gold)]">
                     {step.number}
                   </span> */}
 
@@ -115,7 +115,7 @@ const ServicesApproach = () => {
             {/* Image Label */}
 
             <div className="absolute bottom-6 left-6">
-              <span className="border border-white/30 bg-black/20 px-4 py-3 text-[9px] font-bold uppercase tracking-[0.25em] text-white backdrop-blur-sm">
+              <span className="border border-white/30 bg-black/20 px-4 py-3 text-[10px] font-bold uppercase tracking-[0.25em] text-white backdrop-blur-sm">
                 Discover · Design · Deliver
               </span>
             </div>

@@ -185,7 +185,7 @@ const PartnerDetailPage = async ({ params }) => {
                     flex
                     items-center
                     gap-2
-                    text-[10px]
+                    text-[12px]
                     uppercase
                     tracking-[0.15em]
                     text-[var(--satt-text-secondary)]
@@ -231,7 +231,7 @@ const PartnerDetailPage = async ({ params }) => {
 
                   <p
                     className="
-                      text-[10px]
+                      text-[12px]
                       font-bold
                       uppercase
                       tracking-[0.22em]
@@ -357,7 +357,7 @@ const PartnerDetailPage = async ({ params }) => {
                   bg-[var(--satt-gold)]
                   px-8
                   py-4
-                  text-[10px]
+                  text-[12px]
                   font-bold
                   uppercase
                   tracking-[0.18em]
@@ -393,7 +393,7 @@ const PartnerDetailPage = async ({ params }) => {
                   border-[var(--satt-border)]/40
                   px-8
                   py-4
-                  text-[10px]
+                  text-[12px]
                   font-bold
                   uppercase
                   tracking-[0.18em]

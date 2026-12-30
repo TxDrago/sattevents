@@ -114,7 +114,7 @@ const PartnerDetailShowcase = ({ partner }) => {
                     hover:shadow-[0_20px_50px_rgba(0,0,0,0.08)]
                   "
                 >
-                  <span className="text-[10px] tracking-[0.15em] text-[var(--satt-gold)]">
+                  <span className="text-[12px] tracking-[0.15em] text-[var(--satt-gold)]">
                     {/* {String(index + 1).padStart(2, "0")} */}
                   </span>
 
@@ -208,7 +208,7 @@ const PartnerDetailShowcase = ({ partner }) => {
                     key={item}
                     className="bg-[var(--satt-text-primary)] p-8"
                   >
-                    <span className="text-[10px] tracking-[0.2em] text-[var(--satt-gold-bright)]">
+                    <span className="text-[12px] tracking-[0.2em] text-[var(--satt-gold-bright)]">
                       {/* {String(index + 1).padStart(2, "0")} */}
                     </span>
 
@@ -376,16 +376,16 @@ const PartnerDetailShowcase = ({ partner }) => {
                 ))}
               </div>
 
-              <p className="mt-6 text-base leading-8 text-[var(--satt-text-secondary)] md:text-lg">
+              <p className="mt-6 text-base leading-8 text-[var(--satt-text-secondary)] text-lg">
                 “{reviews[activeReview].text}”
               </p>
 
               <div className="mt-8">
-                <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-[var(--satt-text-primary)]">
+                <p className="text-[12px] font-bold uppercase tracking-[0.2em] text-[var(--satt-text-primary)]">
                   {reviews[activeReview].name}
                 </p>
 
-                <p className="mt-2 text-[10px] uppercase tracking-[0.15em] text-[var(--satt-text-secondary)]">
+                <p className="mt-2 text-[12px] uppercase tracking-[0.15em] text-[var(--satt-text-secondary)]">
                   Client Experience
                 </p>
               </div>

@@ -85,7 +85,7 @@ const GalleryVideoShowcase = () => {
               </div>
 
               <div className="absolute bottom-6 left-6 right-6">
-                <span className="text-[9px] font-bold uppercase tracking-[0.25em] text-[var(--satt-gold)]">
+                <span className="text-[10px] font-bold uppercase tracking-[0.25em] text-[var(--satt-gold)]">
                   {item.category}
                 </span>
 

@@ -130,7 +130,7 @@ const PartnerCard = ({ partner, index = 0 }) => {
 
           <p
             className="
-              text-[9px]
+              text-[10px]
               font-bold
               uppercase
               tracking-[0.2em]
@@ -163,7 +163,7 @@ const PartnerCard = ({ partner, index = 0 }) => {
             className="
               mt-2
               flex items-center gap-1.5
-              text-[10px]
+              text-[12px]
               uppercase
               tracking-[0.12em]
               text-[var(--satt-text-secondary)]
@@ -202,7 +202,7 @@ const PartnerCard = ({ partner, index = 0 }) => {
               mt-6
               inline-flex
               items-center gap-3
-              text-[10px]
+              text-[12px]
               font-bold
               uppercase
               tracking-[0.18em]

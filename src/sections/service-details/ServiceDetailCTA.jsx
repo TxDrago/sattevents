@@ -42,13 +42,13 @@ const ServiceDetailCTA = ({ service }) => {
             {cta.title}
           </h2>
 
-          <p className="mx-auto mt-6 max-w-2xl text-l bold leading-7 text-white/60 md:text-base">
+          <p className="mx-auto mt-6 max-w-2xl text-l bold leading-7 text-white md:text-base">
             {cta.text}
           </p>
 
           <Link
             href="/contact"
-            className="group mt-9 inline-flex items-center gap-4 bg-[var(--satt-gold)] px-7 py-4 text-[10px] font-bold uppercase tracking-[0.2em] text-black transition-all duration-300 hover:bg-[var(--satt-gold-dark)] hover:text-white"
+            className="group mt-9 inline-flex items-center gap-4 bg-[var(--satt-gold)] px-7 py-4 text-[12px] font-bold uppercase tracking-[0.2em] text-black transition-all duration-300 hover:bg-[var(--satt-gold-dark)] hover:text-white"
           >
             {cta.button}
 

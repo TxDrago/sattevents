@@ -43,7 +43,7 @@ const ServiceDetailHero = ({ service }) => {
 
             <span className="h-px w-12 bg-[var(--satt-gold)]" />
 
-            <span className="text-[12px] font-bold uppercase tracking-[0.3em] text-white/70">
+            <span className="text-[12px] font-bold uppercase tracking-[0.3em] text-white">
               {service.type}
             </span>
           </motion.div>
@@ -80,7 +80,7 @@ const ServiceDetailHero = ({ service }) => {
           >
             <Link
               href="/contact"
-              className="group inline-flex items-center gap-4 border border-[var(--satt-gold)] bg-[var(--satt-gold)] px-6 py-4 text-[10px] font-bold uppercase tracking-[0.2em] text-black transition-all duration-300 hover:bg-[var(--satt-gold-dark)] hover:text-white"
+              className="group inline-flex items-center gap-4 border border-[var(--satt-gold)] bg-[var(--satt-gold)] px-6 py-4 text-[12px] font-bold uppercase tracking-[0.2em] text-black transition-all duration-300 hover:bg-[var(--satt-gold-dark)] hover:text-white"
             >
               Plan Your Event
 
@@ -101,7 +101,7 @@ const ServiceDetailHero = ({ service }) => {
           transition={{ delay: 1, duration: 0.8 }}
           className="absolute bottom-8 right-6 hidden items-center gap-3 xl:flex"
         >
-          <span className="text-[9px] uppercase tracking-[0.25em] text-white/50">
+          <span className="text-[10px] uppercase tracking-[0.25em] text-white/50">
             Explore
           </span>
 

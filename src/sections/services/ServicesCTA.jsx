@@ -40,14 +40,14 @@ const ServicesCTA = () => {
             </span>
           </h2>
 
-          <p className="mx-auto mt-6 max-w-xl text-l bold leading-7 text-white/70">
+          <p className="mx-auto mt-6 max-w-xl text-l bold leading-7 text-white">
             Tell us what you're imagining. We'll help turn the idea into an
             experience worth remembering.
           </p>
 
           <Link
             href="/contact"
-            className="group mt-10 inline-flex items-center gap-4 border border-[var(--satt-gold)] bg-[var(--satt-gold)] px-7 py-4 text-[10px] font-bold uppercase tracking-[0.2em] transition-all duration-300 hover:bg-[var(--satt-gold-dark)] hover:text-white"
+            className="group mt-10 inline-flex items-center gap-4 border border-[var(--satt-gold)] bg-[var(--satt-gold)] px-7 py-4 text-[12px] font-bold uppercase tracking-[0.2em] transition-all duration-300 hover:bg-[var(--satt-gold-dark)] hover:text-white"
           >
             Plan Your Event
 

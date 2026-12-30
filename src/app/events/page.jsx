@@ -77,13 +77,13 @@ export default function EventsPage() {
 
                     {/* Number */}
 
-                    {/* <span className="absolute left-5 top-5 text-[10px] tracking-[0.2em] text-white">
+                    {/* <span className="absolute left-5 top-5 text-[12px] tracking-[0.2em] text-white">
                       {event.number}
                     </span> */}
 
                     {/* Category */}
 
-                    <span className="absolute bottom-5 left-5 text-[9px] font-bold uppercase tracking-[0.25em] text-white">
+                    <span className="absolute bottom-5 left-5 text-[10px] font-bold uppercase tracking-[0.25em] text-white">
                       {event.category}
                     </span>
                   </div>

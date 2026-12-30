@@ -50,7 +50,7 @@ const CTA = () => {
             >
               <span className="h-px w-12 bg-[var(--satt-gold)]" />
 
-              <span className="text-[10px] uppercase tracking-[0.3em] text-white/70">
+              <span className="text-[12px] uppercase tracking-[0.3em] text-white">
                 Let's Create Together
               </span>
             </motion.div>
@@ -99,7 +99,7 @@ const CTA = () => {
                 duration: 0.8,
                 delay: 0.25,
               }}
-              className="mt-7 max-w-xl text-l bold leading-7 text-white/70 md:text-base"
+              className="mt-7 max-w-xl text-l bold leading-7 text-white md:text-base"
             >
               Whether it is a wedding, corporate gathering, public celebration,
               sporting event or adventure experience, let&apos;s create
@@ -122,7 +122,7 @@ const CTA = () => {
 
               <a
                 href="#contact"
-                className="group inline-flex items-center gap-4 border border-[var(--satt-gold)] bg-[var(--satt-gold)] px-7 py-4 text-[10px] uppercase tracking-[0.2em] text-[var(--satt-text-primary)] transition-all duration-300 hover:bg-[var(--satt-dark-gold)] hover:text-white"
+                className="group inline-flex items-center gap-4 border border-[var(--satt-gold)] bg-[var(--satt-gold)] px-7 py-4 text-[12px] uppercase tracking-[0.2em] text-[var(--satt-text-primary)] transition-all duration-300 hover:bg-[var(--satt-dark-gold)] hover:text-white"
               >
                 Plan Your Event
                 <ArrowUpRight
@@ -137,7 +137,7 @@ const CTA = () => {
              <a
   href="#recent-works"
   style={{ color: "var(--satt-text-third)" }}
-  className="inline-flex items-center gap-3 border border-white/40 px-7 py-4 text-[10px] uppercase tracking-[0.2em] transition-all duration-300 hover:border-[var(--satt-gold)] hover:bg-white/10"
+  className="inline-flex items-center gap-3 border border-white/40 px-7 py-4 text-[12px] uppercase tracking-[0.2em] transition-all duration-300 hover:border-[var(--satt-gold)] hover:bg-white/10"
 >
   Explore Our Work
 </a>
@@ -149,7 +149,7 @@ const CTA = () => {
           ===================================== */}
 
           <div className="absolute bottom-8 right-8 hidden md:block">
-            <span className="text-[9px] uppercase tracking-[0.3em] text-white/50 [writing-mode:vertical-rl]">
+            <span className="text-[10px] uppercase tracking-[0.3em] text-white/50 [writing-mode:vertical-rl]">
               Satt Event Planners
             </span>
           </div>

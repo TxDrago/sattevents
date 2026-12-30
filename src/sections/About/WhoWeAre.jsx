@@ -103,7 +103,7 @@ const WhoWeAre = () => {
               ].map((item) => (
                 <span
                   key={item}
-                  className="text-[9px] font-medium uppercase tracking-[0.2em] text-[var(--satt-text-primary)]"
+                  className="text-[10px] font-medium uppercase tracking-[0.2em] text-[var(--satt-text-primary)]"
                 >
                   {item}
                 </span>
@@ -113,7 +113,7 @@ const WhoWeAre = () => {
             {/* Small Link */}
 
             <div className="mt-10 inline-flex items-center gap-3 border-b border-[var(--satt-gold)] pb-2">
-              <span className="text-[9px] font-medium uppercase tracking-[0.25em] text-[var(--satt-text-primary)]">
+              <span className="text-[10px] font-medium uppercase tracking-[0.25em] text-[var(--satt-text-primary)]">
                 What We Create
               </span>
 

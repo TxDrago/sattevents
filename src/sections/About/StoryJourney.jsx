@@ -140,7 +140,7 @@ const StoryJourney = () => {
             <div className="absolute bottom-8 left-8 right-8 flex items-end justify-between gap-6 md:bottom-12 md:left-12 md:right-12">
 
               <div>
-                <p className="text-[9px] font-medium uppercase tracking-[0.3em] text-[var(--satt-gold-bright)]">
+                <p className="text-[10px] font-medium uppercase tracking-[0.3em] text-[var(--satt-gold-bright)]">
                   The Satt Journey
                 </p>
 
@@ -176,7 +176,7 @@ const StoryJourney = () => {
             viewport={{ once: true }}
             transition={{ duration: 0.8 }}
           >
-            <p className="text-[10px] font-medium uppercase tracking-[0.3em] text-[var(--satt-gold-dark)]">
+            <p className="text-[12px] font-medium uppercase tracking-[0.3em] text-[var(--satt-gold-dark)]">
               Our Journey
             </p>
 

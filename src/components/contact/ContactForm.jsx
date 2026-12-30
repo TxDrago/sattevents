@@ -93,7 +93,7 @@ export default function ContactForm() {
     return (
       <div className="flex min-h-[500px] items-center justify-center text-center">
         <div className="max-w-md">
-          <span className="text-[10px] font-bold uppercase tracking-[0.3em] text-[var(--satt-gold-dark)]">
+          <span className="text-[12px] font-bold uppercase tracking-[0.3em] text-[var(--satt-gold-dark)]">
             Thank You
           </span>
 
@@ -113,7 +113,7 @@ export default function ContactForm() {
               setSubmitted(false);
               setErrorMessage("");
             }}
-            className="mt-8 border border-[var(--satt-gold)] px-7 py-3 text-[10px] font-bold uppercase tracking-[0.2em] transition-colors duration-300 hover:bg-[var(--satt-gold)]"
+            className="mt-8 border border-[var(--satt-gold)] px-7 py-3 text-[12px] font-bold uppercase tracking-[0.2em] transition-colors duration-300 hover:bg-[var(--satt-gold)]"
           >
             Send Another Enquiry
           </button>
@@ -127,7 +127,7 @@ export default function ContactForm() {
       {/* FORM HEADER */}
 
       <div className="mb-10">
-        <span className="text-[10px] font-bold uppercase tracking-[0.3em] text-[var(--satt-gold-dark)]">
+        <span className="text-[12px] font-bold uppercase tracking-[0.3em] text-[var(--satt-gold-dark)]">
           Event Enquiry
         </span>
 
@@ -223,7 +223,7 @@ export default function ContactForm() {
       <div>
         <label
           htmlFor="message"
-          className="text-[9px] font-bold uppercase tracking-[0.2em] text-[var(--satt-text-secondary)]"
+          className="text-[10px] font-bold uppercase tracking-[0.2em] text-[var(--satt-text-secondary)]"
         >
           Tell Us About Your Event
         </label>
@@ -256,7 +256,7 @@ export default function ContactForm() {
         <button
           type="submit"
           disabled={loading}
-          className="group flex w-full items-center justify-between bg-[var(--satt-gold)] px-6 py-5 text-[10px] font-bold uppercase tracking-[0.25em] transition-colors duration-300 hover:bg-[var(--satt-gold-dark)] disabled:cursor-not-allowed disabled:opacity-60"
+          className="group flex w-full items-center justify-between bg-[var(--satt-gold)] px-6 py-5 text-[12px] font-bold uppercase tracking-[0.25em] transition-colors duration-300 hover:bg-[var(--satt-gold-dark)] disabled:cursor-not-allowed disabled:opacity-60"
         >
           <span>
             {loading ? "Sending Enquiry..." : "Send Enquiry"}
@@ -288,7 +288,7 @@ function Field({
     <div>
       <label
         htmlFor={name}
-        className="text-[9px] font-bold uppercase tracking-[0.2em] text-[var(--satt-text-secondary)]"
+        className="text-[10px] font-bold uppercase tracking-[0.2em] text-[var(--satt-text-secondary)]"
       >
         {label}
       </label>
@@ -323,7 +323,7 @@ function SelectField({
     <div>
       <label
         htmlFor={name}
-        className="text-[9px] font-bold uppercase tracking-[0.2em] text-[var(--satt-text-secondary)]"
+        className="text-[10px] font-bold uppercase tracking-[0.2em] text-[var(--satt-text-secondary)]"
       >
         {label}
       </label>
